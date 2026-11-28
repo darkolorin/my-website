@@ -1,8 +1,20 @@
 {
-  "generated_at_utc": "2026-11-28T07:49:17Z",
+  "generated_at_utc": "2026-11-28T20:02:19Z",
   "source": "https://t.me/chillhousetech",
   "channel": "chillhousetech",
   "posts": [
+    {
+      "id": 1361,
+      "url": "https://t.me/chillhousetech/1361",
+      "date_utc": "2026-11-28T15:56:30+00:00",
+      "hash": "8ce8bb8a90cc4dbd6042f6704f77429bbe7db6fc4a3b29e492674566b377a9e5",
+      "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
+      "text_ru": "Устаревает ли продуктовый опыт/интуиция? Ну типа там 10 лет назад что-то сделали и продолжаем думать, мол еще актуально\n\n- Конечно, но что-то все-таки остается полезным\n- Да, полезны только навыки работы с людьми\n- Нет, любой опыт это опыт\n- Зависит от продукта\n- Все меняется настолько быстро, что нужно смотреть всю динамику за много лет\n- Ваш вариант мнение в комменты",
+      "images": [],
+      "title_en": "",
+      "text_en": "Does product experience/intuition get outdated? Like you did something 10 years ago and keep thinking, like, it’s still relevant\n\n- Of course, but some stuff still stays useful\n- Yeah, only the people-working skills are useful\n- No, any experience is experience\n- Depends on the product\n- Everything changes so fast you need to look at the whole dynamics over many years\n- Your option/opinion in the comments",
+      "content_kind": "poll"
+    },
     {
       "id": 1360,
       "url": "https://t.me/chillhousetech/1360",
@@ -98,7 +110,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Еще забавный \nэвал (https://goodhartlabs.com/honeybench)\n. Как часто модели читерят, чтобы выполнить задачу даже когда требования и результат четко определены(чем ниже столбик тем лучше). Ну лидерство тут понятно за кем.",
       "images": [
-        "https://cdn4.telesco.pe/file/ZPkyGsCUXFTW_fB17_KOM7mC9fxC148UhRkD8o7qJAM9pSgWMGMbmHwGWur0lwymtCz3PCNphRXCLrDLyXh_WTxDHeA1O6U_zdlmmx7oH9l80IxrtrHTHM4kNJqulmWgUfS_1YB9GyttLBHsEKrLg1BkBkV4CXdHgShoG2Z5hyGya6HxwmLoe2QQZrSR6LNNipAhycezTNiM_aOoGHKtp4bxUKgiLuQbPR1PwZdNUI87elsOBbzlbZ834ta3eU3al9zdkbQCPZDgMENy4gSNjN-0T3Eaw2wt_x2q5wH822Tr3y12vdXz2eOL9AcTahrNsjhMcrlPh-tvW8Fx2XORMg.jpg"
+        "https://cdn4.telesco.pe/file/nfoqvBZGdR3DKggQrGHGJqAQx6Z2gOeLjRUt_mPYf0wiFb3mcbAykeLKc7NgcSLUWWLuI5rfbpm_xGf4JFZ6EKx0cc2EsSggHbhaXxfsTt_A4898ArfzxDXGSbikyjZCmyjcjk4i_5LtCIRkuiJgCKwFJjAr5Ip4xoZ2c7LlzSMuos4d6n8fnsaiOTmEmQ5N-L5V1SQiJ6Yf-GKR3TKxov7oa7lcbWztCZH0grSVjYnELIcwuI3JfYRHo5YdgoTNfrAmNd_teTs97E5DB7jG5UDV27Ki4xtIvS5gkb8C__2myREInkifH-F-yvVASGZADElvEDX8m3jsCrKI2IvFMQ.jpg"
       ],
       "title_en": "",
       "text_en": "Another funny eval (https://goodhartlabs.com/honeybench). How often models cheat to get the task done even when the requirements and the result are clearly defined (the lower the bar the better). And yeah, it’s pretty obvious who’s leading here.",
@@ -124,7 +136,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "A wall? Или плато так сказать. Грубо говоря за каждый потраченный на модель ярд баксов все меньше прогресса. Ну и получается скоро начнется процесс конвергенции, но для других игроков он будет стоить очень дорого. Ну пока что дешевле тренить не стало.",
       "images": [
-        "https://cdn4.telesco.pe/file/t-Hz9LJMW-Pp-PDKB2Kz7QBxBkRXrJOF_GO1uOa506MO82j6gHi2Kxbdc7cCHjsIv8dtCZvzLLc7lCH7bELd862HA2xMOGZj44_RJgWJDE1Il6lhbgQ3qwGGLw8i-6rb2-ZgWTRSi0bbDS2qCpEOpVaf22n8P06TkOLsQ_H243Wa1Jjd3zDL0eivr8G9MljUYR8CfoXmfMXy4K78XB56AtfKi63jHY56n_z6GZR7Q4ZsKSESdIxMwyffVfpQW6RPNRm0pF3zluVeedUAdFmabOhWy44rmkBzqSbNt1FdlscpA0BafqkMArQVuzTT3iJGIfNI7NlrHUP9XT4fWv2_HQ.jpg"
+        "https://cdn4.telesco.pe/file/Ube_wS0w2xxRbYbga-Hv041-RTQmm9A2dr0LLBr624YnHvAUYHCwGEqjPFpa_2XPXyWI5QfrK6kdbhfgHBVxBdWuQc1eNa_9jfej_FtwexiwTp8eUeDM6ESsog-dnb0h6cGIDHGKjTiZvd6zeADCI-YrNUGebUaKFh4GXeQZ_oESQlIJMGXTkPYiFi5Z0bWRPy96bu1ASp4YOSlOWR0q1qDUk1SqSnWfQ8V5GxyKLBQU6u_UoqUleFRtmINGWaKx_cxfSe8m8G5-9z2cWqhhsANzSMZi54GDVmAPOzfAlkVI5hyoIPH7ZHWr4mGzXyS2hKjqk6rD24OY1yKP8sszew.jpg"
       ],
       "title_en": "",
       "text_en": "A wall? Or a plateau, so to speak. Roughly speaking, for every extra yard of bucks spent on the model you get less and less progress. And so it turns out the convergence process is gonna start soon, but for the other players it’s gonna cost a hell of a lot. Well so far it hasn’t gotten any cheaper to train.",
@@ -138,7 +150,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Все (https://x.com/loresjpg/status/2118880329490637049?a=xZfXUzMnLP55I2lmVF8&s=46)\n, что нужно знать о бенчах и китайских моделях. Господа переименовали файлики в lower case и поменяли пару инструкций не меняя суть задачи.",
       "images": [
-        "https://cdn4.telesco.pe/file/Vgew6rDvkWZ9_gayremyupOQ_24xH26bwWQR5K2qZRRhXvyHJ0JlVUh7_-0XYBPniry4-_nt4SYfFODscwP1v0bezFxjch4a5cbpWXjaYHEQHT-wb5GG_vJKZGTzd40LsQF0JhYBcFodIcYQ3Dvz6NDNiZMrwXJSZwmRXKm14-i_7at1wVlK7hmASHn9HEZhi41kX4EWV1SG1_RiDIAJuZF5EFzBoPKbAFcmzNpW8ervFGzlnb7Wa-32M42pEW71HqCZx72tURXQEWJ_xzbR62iSJ9WoPjiJhp8BtJq-wx-l8Nh2XdkA4qqNg5hyJBt2a4xS5YuZDGF4tlNW5IsyqQ.jpg"
+        "https://cdn4.telesco.pe/file/KzxN3-kWrzUvv4Jd27z_Om2JjD4VQy65vYYO2hbjn6SWQYeYh9MqFlyRpF9-9lsgPSkG8ly0ZGt-dhv0iXrsA3Gkg3C8u9JXCcj2--kHF4A1mlUl6bXLqkhlhIFlFzDCLmLcDIKQQGa83slcU3BHKuNDJhH6WrqDQh9bFo30N96RvMSXd0SG0eCivCu88llZ0Dqd4FclQhkjaHyQ9RCwyoYThRxTe89y39OiSTy6Yi_8DY5qqK8alUx-Q_ENq3lIIvkN86CxEnlKvqPFKCnxgGdME3qHXGI1ZrvK2qwChUdDEWlxxllsJyC_ln5KISHmFncjD2pQCnDLQ3nzzhruIQ.jpg"
       ],
       "title_en": "",
       "text_en": "Everything (https://x.com/loresjpg/status/2118880329490637049?a=xZfXUzMnLP55I2lmVF8&s=46)\nyou need to know about benches and Chinese models. The gentlemen renamed the little files to lower case and changed a couple of instructions without changing the essence of the task.",
@@ -224,7 +236,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Достаточно интересная картинка выходит",
       "images": [
-        "https://cdn4.telesco.pe/file/cSZ2oHnrK5Icaqw_OI26Ta_IFSHp2B_aFKCRFP9KY5in30G_31IZFwTsXZgM7usssuPHEAkFz31vOzCa0E5F8RsouIlbbs6FI-v8Y_w3Xbof-CvPj_5mevDup0kjsU2ZMLNI5W1ALsD6i62R84GYbqZUbCy44R-rSqqUNT0-MgO7rSc7QiLgGQ38g52AgaaLA-hYFGHG_iRNEts-RhY9LXfV2vHRpFmVVMVzFypLpYvpZKUYarVcP6-tev6mLQZarV4jETkPlkDaKkkORgSSaLw7pzAZpCmoiAuq3JDWw8ogE7TylYhjR23t9toPjrdXNzamwCUyGDudttvh1nCtlg.jpg"
+        "https://cdn4.telesco.pe/file/i5cl68K2KsKtKXzCB_gKGXSfope4CyrP_XZe_LEpbj9el-AgaT7KR07u2qjWqcPV9SpR-NqoX3fiVih3eR4AOi54SXyxEHYoVggS4che98B9JgK_hZJb0SZ-br69Q-NJa7kTv1QDDCRcMBwWMy38gGZ7E-aVB9wXcrj4c3mpkVdxEL-ydxPiMitv8lX2S24AYlo3GJ54nOCTAtojAAIlOQAwHFw-Y5Dd3daGc2kNH26uNI8gWy2Wt5W1XaUhQoSDkHOFoCqu6Y29rQRH_P1X6HbR5CbRYo1ctvEzWzYvY9rFUpl5G6AasYWK4ePnOjbqzfpmANMjDYe-tNqyyfvniw.jpg"
       ],
       "title_en": "",
       "text_en": "A pretty interesting picture is shaping up",
@@ -264,7 +276,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Оказывается google \nчто-то (https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/)\n умеет. Ну или это просто таблица с циферками.",
       "images": [
-        "https://cdn4.telesco.pe/file/U4vz7mh6yRo0ogMmxXjbYzoIXkvwbcp0JxRnRg2zpAnPVReYKwy0S6EmR9TuQsiNITtgUOBULE_SIa9LcwLwQRN22fqryylTWt5txDRdZ-wtZGW-4_sTMeLmkpyiZ2SSrsY-5NqmKNkTWARJe5wvFM6vWU8v5w10FqaIN8AX8CMP6oGu2UC77kGdxqC2ZPC2N969m1CPanvkmwjPxAKSXaZTs8A5Z0CK_IMHbJsQ0HfomvEQL5yBjmeZRBlON-_TOuccpCPzJj-c6tXxnFF-DF8cSrG3rNKxK0d8PsnULP_5Fie--bmmDDgihFDKYBIhA_thkNAmdmGz1ReLYFdj6g.jpg"
+        "https://cdn4.telesco.pe/file/hBIpk76bQ-4P9Th62ih_X8lxnzGdTBULcf2OOt5Aya3Ou7jXGciGkwfaTl8lxI6byQzqgTG1fNBd-6dzwwrmUQfei1L5dDwQ1PnE3YyTD8HGv72zlpN8-N0sOsvmD6SPXfEfGESAwf0ItRuTNp3kTamS9rHMAKR93zPOd6BFVtI2nLC6nnFGzCzFGm7r-cnN94T8AQndyBHjmFpalbEqINyepYrBSsLDEs3Q-RWbzjbmrqqmI-xk_t70VR5kidfXUSC_uSg7eQ0MZrPN3-Df97gccbRvV7D6SCRJ3BWXnCeRk5ltHDM3GR7_xzZGA1VLnGXpIhcROHLhaBkfR5xuxw.jpg"
       ],
       "title_en": "",
       "text_en": "Turns out google\ncan do\nsomething. Or it’s just a table with little numbers.\n\nLinks:\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
@@ -303,25 +315,11 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "На тему \nприложений (https://open.substack.com/pub/a16z/p/charts-of-the-week-so-many-apps-so?r=3p9xs&utm_medium=ios)\n и AI бума. Вообщем приложений много, но ими никто не пользуется. Персональный софт выходит.",
       "images": [
-        "https://cdn4.telesco.pe/file/gt0vNx47yxyFsIj8K_Mhm5vdG0xITNQE4I_sndFZG-MJHzEVnrBVhdm6k1Es4kbhJeR2aAzAYlgk1GWpptrq7Cj_l1V862xBwhkhARVzo0B1FxUf1Zm4rIzesbXQQqJ2gNHBEZMgTHV2qYYmI7YidSpVdrvnwddtUhviY5uEBBKa86gRhl5VxxZShzPKgVUFcB04RkGSwgDUrKXVZkL2Dcl-CBUq7R5jTFMKNiyw3ti5SgHpAOhWrnxliMWOAk0qs3XEwx5k2qDte1mxy-rncpSKeuCLxIJxFhc0ndL68S4GbMSBc9pw5E2dXFzo69O6eTuh9J7raIO2FMke6oB3Cw.jpg",
-        "https://cdn4.telesco.pe/file/cCF9Pl8ycGTfaoQk8q40CWtsfJ1b588DGk19ZN0j8slpyZwJBv1K0lke8WhELRsJvVbTHvH34eR2Xb6gVejvl8_NMwi3r3ig3vwZP0W8DATw8ZJ6Ou814MLmcnRc-3AU2gCPRvTOWfBqBRkINxkRDTw2KoL3KoSLzvoYYldGBChHOdJs3GWYzOyRXMMkuMn1f8WPlQ6QZ0c6ZGaFPcPGPwAR7TTi4IcPDJz0B_yfKEhOQkSxKrgsjaQjWnsSK7IYC0FxvaltFCegYuLq1Y_JKeMouMGgwGgajC8wthT1Jq8iyGBQRinF_K9RwkEEpPAtE5e8j-oexK2UHvV9PxRLJg.jpg"
+        "https://cdn4.telesco.pe/file/aKgffM9z6rnMtkultu_ykaPox5rWZcxNksUY8gPbBVPa3o1BA2Scev44XRhk-vXbxvdw6888_qprwtJh-6cApFd9qm9yjXDPrGPDNrR2e1x88KHIqR57kodWxRSZN3dBjNvPLRut6BGX51tNhojz2oan4r_SKxCQZcKQU65Ahke07Fm9gxD47XVKG3sxN_3jg1ePaZ7tZghQlkZ5riIhmfJBAAKbk0H_9S9ThAsjbcEBwW9j8XFOkkj8yCRr_s1m1Nzn8yC5fII3kjX_zgxeI9ONnJseRy1oi1_qWANTLa2bNfYV3au97k9LNRNC6FcY6g0hEMwIN1Z5VPKZZMfbyA.jpg",
+        "https://cdn4.telesco.pe/file/adY6l66RMXe1a1nLobu_8bS1NGr4cQ4tJSlnovGTw2jxbMwr8MW3Hd1u31ecMmoB2eJi6h5LVpgjz7idVKpqws6I8f5VwWtCKbj69x6NVzGYv7tw41nCIRme2sP75J1e06shjnKG0eXt2Bb4Hgy_NZLnMvvM7TyqM0RORqgmXTQUdmGXY5kjwZkQy5NuUvfHxyS2dlEXnKVzsOi8nDzK_09gmLJflbpwqbUKUZC85mxJFsGwEQ0-_W8ZZNA21rTmiQM3Mcf3GP-SKugGZILV9piB0fDQ6i3EAkh32KiHakn8-Yw_un0as64rA3neZ6YQBCPLYC3V6nBOqRdS-5NSeQ.jpg"
       ],
       "title_en": "",
       "text_en": "On the topic of apps and the AI boom. Basically there are tons of apps, but nobody uses them. Personal software is coming out.\n\nLinks:\nhttps://open.substack.com/pub/a16z/p/charts-of-the-week-so-many-apps-so?r=3p9xs&utm_medium=ios",
-      "content_kind": "photo"
-    },
-    {
-      "id": 1335,
-      "url": "https://t.me/chillhousetech/1335",
-      "date_utc": "2026-09-15T14:36:30+00:00",
-      "hash": "aabc3cd2e7b4dbd1e2edac7e9401042196b0b302cf58cf191753e7af7e66aa05",
-      "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
-      "text_ru": "На тему контроля за AI",
-      "images": [
-        "https://cdn4.telesco.pe/file/oyZN9z3dS3dwCW4pvVw7PEsy05eizL0gJCQRPi6ZAMQTvjU_mzbCWrVhWUw_AZN0x61SO3VQ-SVX13rsdRhVcFfTz1R3E0ZfZKVGOFj_BpM2CEYDFZPf18-21o05lwihzoLHCk2pbLU4kksBIjMPVmik4vQg0BP5Xj4nyb4QcwKJJRxgJy_141BAWz0s0bZ-OO0ev5TVSaiYSkjp9zavZX_DDc--qkELB-UiEHokbFC1ASxYG8LJgdzdIZsznbBLXwvI9_x-bWbMw9zNygnPC63c5tpWT6VUwWqcrO4VWUUPcJDItArxk_XJ115B6fvGDYKSToCg2tD0qh14FrJ8aA.jpg"
-      ],
-      "title_en": "",
-      "text_en": "On the topic of AI oversight",
       "content_kind": "photo"
     }
   ]
