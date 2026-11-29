@@ -3,6 +3,20 @@
   "source": "https://t.me/chillhousetech",
   "posts": [
     {
+      "id": 1366,
+      "url": "https://t.me/chillhousetech/1366",
+      "date_utc": "2026-11-29T14:55:41+00:00",
+      "hash": "d77bbf48f452bd751c2ecd234b7186831e2bd5cc224eb4395dc4397837995841",
+      "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
+      "text_ru": "Топ. Очень логично. Реально ученые получают мало мотивации в виде денег. А вот AI компании как раз видят в этом пиар и он очень дорогой.",
+      "images": [
+        "https://cdn4.telesco.pe/file/Z973VAPysCNWer_L_CmL44rQ2FWCfrr8QTIUsd41VUzjR34SxUfMK9uJbqAP4IMnHq4vaw-zIswx6-m-YVUwh03Fp2Z2PRzaA-Qmn4dKKp_VZ9cwJHQ42A31d5MRynxIS7FpQbJz8zkO8kWu2fPvBvB6C3V7dZg4YURH3yq4-tutbJ0BjvSVntSk0eDxhU66z7q0PQBPhxmwbG3DADEsUr_hd1DY-XaufnoQWW9P4ZDITdGZPRtrs8mbd8d2y9lGitOwBpapDFCld3F8QfBFIzrtCwmSdtenQJaYlEHTi8Nxj6tl0tA-e4Wqv4Cg2_2m96WiaEXPPUKdsD8eAok_ug.jpg"
+      ],
+      "title_en": "",
+      "text_en": "Top. Very logical. Scientists really don’t get much motivation in the form of money. But AI companies, on the other hand, totally see PR in this — and it’s very expensive.",
+      "content_kind": "photo"
+    },
+    {
       "id": 1362,
       "url": "https://t.me/chillhousetech/1362",
       "date_utc": "2026-11-28T22:43:00+00:00",
@@ -126,7 +140,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Еще забавный \nэвал (https://goodhartlabs.com/honeybench)\n. Как часто модели читерят, чтобы выполнить задачу даже когда требования и результат четко определены(чем ниже столбик тем лучше). Ну лидерство тут понятно за кем.",
       "images": [
-        "https://cdn4.telesco.pe/file/nfoqvBZGdR3DKggQrGHGJqAQx6Z2gOeLjRUt_mPYf0wiFb3mcbAykeLKc7NgcSLUWWLuI5rfbpm_xGf4JFZ6EKx0cc2EsSggHbhaXxfsTt_A4898ArfzxDXGSbikyjZCmyjcjk4i_5LtCIRkuiJgCKwFJjAr5Ip4xoZ2c7LlzSMuos4d6n8fnsaiOTmEmQ5N-L5V1SQiJ6Yf-GKR3TKxov7oa7lcbWztCZH0grSVjYnELIcwuI3JfYRHo5YdgoTNfrAmNd_teTs97E5DB7jG5UDV27Ki4xtIvS5gkb8C__2myREInkifH-F-yvVASGZADElvEDX8m3jsCrKI2IvFMQ.jpg"
+        "https://cdn4.telesco.pe/file/f1bXt4_ohSNEMrKJLrK4gS1ed8MirW52zUua350VHsKXNzBbPSMQvHxKsGUOp9PVPa7dpfg5-N2HMhyo9tfbL9XPe7BMplyBQq9Rz4AOZQDm7wBD64bu8Fm3Sm-IBf_qBeucGLEhsG-hbC-cv-C0VUIwsvp0n7JtvbpJQJGuk3L46Y42EWIT-xgj6G3HdmAi4c-NJHlsinFBmHIt6hEUtNkzw1X6DUL7c2wW5DAsEQBfbXfytqZ4RECTgiMprfzCy_ch-nPwxvAh_00X3ja92nJ0VKpBHMFbbGwJ4PQfkmuehK7eFIxjlnRIKQec1ai-TZUBTXevKohLlx0EAjSD1A.jpg"
       ],
       "title_en": "",
       "text_en": "Another funny eval (https://goodhartlabs.com/honeybench). How often models cheat to get the task done even when the requirements and the result are clearly defined (the lower the bar the better). And yeah, it’s pretty obvious who’s leading here.",
@@ -152,7 +166,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "A wall? Или плато так сказать. Грубо говоря за каждый потраченный на модель ярд баксов все меньше прогресса. Ну и получается скоро начнется процесс конвергенции, но для других игроков он будет стоить очень дорого. Ну пока что дешевле тренить не стало.",
       "images": [
-        "https://cdn4.telesco.pe/file/Ube_wS0w2xxRbYbga-Hv041-RTQmm9A2dr0LLBr624YnHvAUYHCwGEqjPFpa_2XPXyWI5QfrK6kdbhfgHBVxBdWuQc1eNa_9jfej_FtwexiwTp8eUeDM6ESsog-dnb0h6cGIDHGKjTiZvd6zeADCI-YrNUGebUaKFh4GXeQZ_oESQlIJMGXTkPYiFi5Z0bWRPy96bu1ASp4YOSlOWR0q1qDUk1SqSnWfQ8V5GxyKLBQU6u_UoqUleFRtmINGWaKx_cxfSe8m8G5-9z2cWqhhsANzSMZi54GDVmAPOzfAlkVI5hyoIPH7ZHWr4mGzXyS2hKjqk6rD24OY1yKP8sszew.jpg"
+        "https://cdn4.telesco.pe/file/hemK4xVSWzjzXktxIE2c3vVxtIoXWGJHw-hniJWA6A4UWdQoYa4yVT0X0n2fSRQ4tcHjOwuqX5e1XYVoAPMpDxYuoccLwwQA3_zbT-tL2x1yPGX2-clwIbPpRVzs8Tn1apsPefMAQoJugTt7Ll-l_CKkE2AlL3apWnoAfHA_chldIq4Oy5z4sIJZs4xQbBJW6rv47KXa3zqtdrPi_Wj20Zpc5VtuAtv0KpCkl5u38NS-FZV72cIoZgubyY7y2VISLAa9DNwB6IRQ6fo9j8Obarmha52K_fYOT6ARwkywU_S_Yiyg3-9H6J7ympjcvAIZKtJPwU-z0YqBzMD4o1QBkA.jpg"
       ],
       "title_en": "",
       "text_en": "A wall? Or a plateau, so to speak. Roughly speaking, for every extra yard of bucks spent on the model you get less and less progress. And so it turns out the convergence process is gonna start soon, but for the other players it’s gonna cost a hell of a lot. Well so far it hasn’t gotten any cheaper to train.",
@@ -166,7 +180,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Все (https://x.com/loresjpg/status/2118880329490637049?a=xZfXUzMnLP55I2lmVF8&s=46)\n, что нужно знать о бенчах и китайских моделях. Господа переименовали файлики в lower case и поменяли пару инструкций не меняя суть задачи.",
       "images": [
-        "https://cdn4.telesco.pe/file/KzxN3-kWrzUvv4Jd27z_Om2JjD4VQy65vYYO2hbjn6SWQYeYh9MqFlyRpF9-9lsgPSkG8ly0ZGt-dhv0iXrsA3Gkg3C8u9JXCcj2--kHF4A1mlUl6bXLqkhlhIFlFzDCLmLcDIKQQGa83slcU3BHKuNDJhH6WrqDQh9bFo30N96RvMSXd0SG0eCivCu88llZ0Dqd4FclQhkjaHyQ9RCwyoYThRxTe89y39OiSTy6Yi_8DY5qqK8alUx-Q_ENq3lIIvkN86CxEnlKvqPFKCnxgGdME3qHXGI1ZrvK2qwChUdDEWlxxllsJyC_ln5KISHmFncjD2pQCnDLQ3nzzhruIQ.jpg"
+        "https://cdn4.telesco.pe/file/bBFN64n0TbJSOc71II2dh98F3S4yAKS2oyrXYz5iC_I6ZNu2gqMe79gtHFirMZVMzWbbSTtx-TRthQyfA1XcHFuzviOWtjfJILsAhUA6QvCGu6ATwYSGVvBpl2mF1SAjaMGxd5z7mp1yTStf0dpit-QrS7-10lNJjHjnXvKG22B7TCNzwzlLs7Sm25ShS5bgM_D91SFGNVdYm2lWHVPfmjIgegYkttBsihDiEqoBFRsA9P6Xa40h2zp_Mm3nysO3ggXfLZqCXPlrqtSRIaVRvfdtYS_2X6zGvW1gDn5MPswocY-5_KQXoRqe45KwTIN9NLCsxb85u6RPkgRwFcEOMQ.jpg"
       ],
       "title_en": "",
       "text_en": "Everything (https://x.com/loresjpg/status/2118880329490637049?a=xZfXUzMnLP55I2lmVF8&s=46)\nyou need to know about benches and Chinese models. The gentlemen renamed the little files to lower case and changed a couple of instructions without changing the essence of the task.",
@@ -303,7 +317,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Достаточно интересная картинка выходит",
       "images": [
-        "https://cdn4.telesco.pe/file/NlC5UCoEvTSVpElk6DAac21IAMkr_KaSrc5PyyQ3d-3MkzImAcHirD0o5XpS5ECNc0biz2_dfkRHrfF9v3PEbpEvFCuavfBbQeOGXGDI9UHZXDZh2a90C7RhDClcwbwqSebQ0_HNbK9Nr8DaABIk-Zu7jNyb-SJr39FYo6SecdJRqauYfgtWtYJVvsCrfHIc4NNlkRFJNpTZe6Gy8EOBljvRHBSjlKvcfeRtgLs7VC1Pua_vYwin-zOhbdDpp6Wu-7KdIEH-cpg-83zCJ5yuYkl9CmxgR58mnMVooCoY4FxvNGpxoItI8vA5nkWJg7l9ti-ojzAgqd-Uq4ovzTOniA.jpg"
+        "https://cdn4.telesco.pe/file/hb2wu1oWpYSGmSG_ySEk5xaii9U-rqSVaPt6NR8dC4Up1hsuA7cDMCNSCB2QXqloDAdbmsOIZ5SUBIIwxGvEOdIqpNu_zgtMfsWaZl0T1AwTsPWJs1ZbW3kAiK9hxSGGfS2SW4MtQb8hhv_hczPAwY9PL27epNWWFGeunpWLimNCCltGJd1_4ba-YF582fEWLo3Q3KH7kyZJtcpssA51ZvXbtlmntHvKiPiCUvaFfy3ww7Qkvisf2vpNe-US0fCsmO-s3OJeJ-MslQqrKNnZtp9LENDCqGJqxaP5gGYLzuD2kWjFhrwqepY5kOBiLXlTe26NfGewEjuxNZe6cn2ucQ.jpg"
       ],
       "title_en": "",
       "text_en": "A pretty interesting picture is shaping up",
@@ -320,7 +334,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Отличный пиар к IPO, все-таки там сидят очень умные \nлюди\n модели",
       "images": [
-        "https://cdn4.telesco.pe/file/juImbtYZMWYtwojOTRc2ra9yd-Wthr4X8NDMMtyOhLskAbe1R9wKNMA9fHLCatZfXppKVybg2ZTHvrpGknFElPt9w-EuvuqJ5rhOeM2uEN67OdIdudn7ZUNPm3llg3kZfStqEvCEjGMV9d4goSpf44IUoXi9WjK6h24GL32pJay7RyuKzDPb6vxtIEit9WuacCbdbqt3EM1TtB-dtjTLusUIFAeglIAvdagvQxgmHnZAPN3qA7xpofGfYOdwRCGXDIFocfFsGGeaNCMJ5ETq1s9Lzj0orXXpIrXJ52ENiFFd34WBHLXRVtCMbmafivftawA7YccKyWwiocfkTpH4hQ.jpg"
+        "https://cdn4.telesco.pe/file/T_RbiKImS_Oup-_nOqwbag4I4WalCUmKKaXn2z_CQ_76X40TbAoZpHm1_HCS9p8XSXUxctCp9XgsXJWdwmVcPDQZ8Cgd_KYgsL6Y_3bTMcwP1fymZ62HX-bX-u63lC5nCMuLzboakNEFuqx5YSruQ3Dtqw5E1Dt9ohSTwRJGe5MxmOs3hprg20zOCTCGs1siiyxc1m1qYsPG2WyEQdvjfkGg19ayJXm8zCz7QF7bt2SSdG6BRyqWRaT5EfUPIeatH5JDahc8NrRExfbzMvTa3-4ktHLdZuOLwxUn8sXIqwUaoI-O285hOTvPC4nzol9zFWF9No7UAjWQlKI2dddPXw.jpg"
       ],
       "title_en": "",
       "text_en": "Great PR for the IPO, after all there are very smart\npeople sitting there\nmodels",
@@ -350,7 +364,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Оказывается google \nчто-то (https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/)\n умеет. Ну или это просто таблица с циферками.",
       "images": [
-        "https://cdn4.telesco.pe/file/oBVbiaq5clEEBrKolWfOp71q_IVbvqvmJ_-mkYYkD1EWEuV7Bkb3ou05Le5deN3T1jUBgQYG221dLYolyN3nM8L2O-XI3h4hHYEfrkcjOhFmXpY3R8-sITQE5BSaKlr9PSqah_qyun05P5fqJgisANSFtZYwpluCJXPt4oM_xvfnpP44dPv5gMq43rGnnxKp65UHkZl9WMTgbC7T42YsRsH9BFPzSJACBiQAXvz95MB5inPJtp3z--Ch6jCGitTk9DRiXlQZb28HfZvDvG0Y0qbmXwrkczdRmRBPdl_9-XCD5NfWsVRHZg5TAaIhYqIN_D0i8vJ0SG5K_ajbRZUhoQ.jpg"
+        "https://cdn4.telesco.pe/file/btLiNMsTJyCm98MYHx4jUeQ-lG-tsYYwUfIs9_fsE1V6cKGaCys0Ta04AY12Jzwr0h76xV4XLkQNTzOVRlL4VuPC-SX6z1a2jbWGJjhH0jZUhxqE9HdGl0TgGT9yequqGS4Ji8hK8Jali8RzOV433TySbeYp8jYJcFTIj5gBUrqCd_OhcltkpFeDJswyUjcibquGaMg8iaEdDwzUfzJ1rbH1bqlhgjclptK62yDBclP-px2wZmomn5YOwsQL6SIrGpW2uCvJm-Uq7t4X97A5QQ3WSws9XrJ3fcdqpLiAEQd8Sfk-yI7EoJ45KW0bhrYpTRpAFNRccuJZIHMCzIAEWQ.jpg"
       ],
       "title_en": "",
       "text_en": "Turns out google\ncan do\nsomething. Or it’s just a table with little numbers.\n\nLinks:\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
