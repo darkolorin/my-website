@@ -3,6 +3,18 @@
   "source": "https://t.me/chillhousetech",
   "posts": [
     {
+      "id": 1368,
+      "url": "https://t.me/chillhousetech/1368",
+      "date_utc": "2026-12-01T17:28:57+00:00",
+      "hash": "a740a1dbefa52bb1573f5d409ac79fbb71b44d0be9279884f84a513022a4463c",
+      "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
+      "text_ru": "У нас тут достаточно важный этап развития компании. Мы делаем фул стэк для запуска агентов локально на вашей машине. Пока только Apple. \nПомимо инференса, квантизации и спекулятивного декодинга мы начали и достаточно успешно свой пост трейн. \nПодробнее рассказали в блог посте.  (https://trymirai.com/blog/towards-ambient-ai)\nРезультаты достаточно интересные ибо мы поняли как моделькой около 10гб размером на вашем маке в домене управления компом получать качество близкое к haiku 5.5. Пока мы еще не во всем сравнялись, но рецепт уже плюс минус ясен. \nТак же запустили в превью агента для вашего мака. \nОбновили главную \nhttps://trymirai.com/\nВ тви \nдвиж (https://x.com/trymirai/status/2127795017045479852?a=qKgfRc6on1RVxbJ02uo&s=46)\n чуть побольше.\nЕсли кому нудно дать потестить вне очереди - пишите закину ссылку в личку",
+      "images": [],
+      "title_en": "",
+      "text_en": "We’re at a pretty important stage of the company’s development here. We’re building a full stack to run agents locally on your machine. Apple-only for now.  \nOn top of inference, quantization, and speculative decoding, we’ve started our own post-train. And it’s been going pretty well.  \nWe talked about it in more detail in the blog post. (https://trymirai.com/blog/towards-ambient-ai)  \nThe results are fairly interesting because we figured out how, with a ~10GB model on your Mac, in the domain of computer control, to get quality close to haiku 5.5. We haven’t matched it across the board yet, but the recipe is already more or less clear.  \nAlso launched an agent preview for your Mac.  \nUpdated the homepage  \nhttps://trymirai.com/  \nOn X there’s some движ (https://x.com/trymirai/status/2127795017045479852?a=qKgfRc6on1RVxbJ02uo&s=46)  \na bit more.  \nIf anyone needs to get in to test outside the queue — hit me up, I’ll drop a link in DMs.",
+      "content_kind": "text"
+    },
+    {
       "id": 1367,
       "url": "https://t.me/chillhousetech/1367",
       "date_utc": "2026-11-30T14:39:06+00:00",
@@ -22,7 +34,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Топ. Очень логично. Реально ученые получают мало мотивации в виде денег. А вот AI компании как раз видят в этом пиар и он очень дорогой.",
       "images": [
-        "https://cdn4.telesco.pe/file/UsVPjMEo35Dt_L0mzHrHud-fWdZbiSGrbMgrdYeCOemnCkZAQe8p6vF28PCi5pKd3TGJ5Ls_EFwKoRQtEw0PbOLtEPyA3xaaGhaHVM7dgkiCI7KwBWzL-25Z9Mj5g48aGdVQmSC4O_yOQ2NOkHBzjzw6RVdKKDPTcvl_8_2xfIAsyhp0Gs9VM2iJMHH2U3iLqLQ4XbMVg9uTCYhh6GSiK2QDpzoQyad7CZ3NAlOACZBKiWYrj1bM0JwjqFpixvJKm0ldzlBFdGCVn_zkSA_VRmwJtGyFKeZIDo10Bl4qMQaGSxGrAZi1bu9OGvpOHupZTGzpncm9jieOK7x_lM1Oig.jpg"
+        "https://cdn4.telesco.pe/file/LvYychUQvj0jh5nLTgekvup0jZz7WkGZvr8RHUapgw1LdhugWeN90QVXXwb__z6WxLykEWQy368yMim6Cp1sK1MYJQqBrbzEd1uevLHJhlbLoyP7OcLrmX8FBcW8pd2P6dTr6vWiAL2ILOnyzSuUEH-rIOW5WqsSciLckVDJjdXXHUVfcJ2on3ZnXq0s2He7CwwNW_ypCLXlCpbQK_2pROfhSE9Fkpc9YbxsM9pr4IAi7RFv9-X5opOk5_4tInJ-lhb_YTy1JfnjLuEuYyulG6zoiQhr-05_BXHz3-1qxyZAg-qjkz0mldw0PUxp8uAV21kv_UwXn_3yVQDg2v3hgA.jpg"
       ],
       "title_en": "",
       "text_en": "Top. Very logical. Scientists really don’t get much motivation in the form of money. But AI companies, on the other hand, totally see PR in this — and it’s very expensive.",
@@ -36,10 +48,10 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "На выходных кстати сделал небольшой \nрисерч (https://x.com/darkolorin/status/2126808005295673374?a=WMwt_gsqEDrEbVagfdg&s=46)\n. Я много играл, играю в разные онлайн игры и смотрю стримы. Решил взять стрим одного стримера и нарезать на кадры. Задача простая для модели: определи оптимальный ход. Все игры выигрышные то есть первое место занял стример. Интересно было узнать смогут ли модели принимать «условно выигрышные решения». Ну не особо найс пики оказались. \nПодробнее в тви. Накиньте лайк - поддержите недорисерчера \n🥳",
       "images": [
-        "https://cdn4.telesco.pe/file/GHkPW4xX0IJ9Ikaysw2OeTugwy0K4RmKgr0NPUL2QbFsfldULLQwTVRXNCCJVV1PC-fEpjVHp5Q1c9hoLzmxOU3AqWEmC4y-a4NhzsYeueSLKsp5WmdwC6GZ8KQ-K99erv4NFi1eMsBaTZa783gHlOtcL4Ge8oC_0fPRQeU3rd7fHontjJoalf0PABVwK2oPasexekvu205gj-rWMDgKDu15suIzFZIcKqCbQYeuC4YMsZ5aoZN0pRcj3ehkH2z4hovqUYOl7UnodHRQ6NcLhQQqQZmaKm99pt8R2Aa-l8Afhww0771vNOfesYTyDc5TC76otu1JnM1Qjc7eGXnfDA.jpg",
-        "https://cdn4.telesco.pe/file/enkpR6eERr4XrAbxgYsP0sNzzyAoNShEoBI6V9zzNkFChpspW4S5_blqDdcjfom4iWKJWMpdOmC5DmnKbFvde31gQrXJZxUHJ7U29sdQ-MQSAB75UhwIn2ki0QJLQWJxAKG-sqndjkAGV6v0-1OZKMQNoaLxj_yS6nI_f9yJCskRdtfyb8XDzmw5inIjNHwfQZeOS3OUsPfvWxMcqTdxigcllEaazrisxZUGuv6YpbYCVkVCiWqGHHEvbkv-8E1tp1zs2RpzW6r0P9Uq48lOLupdKMdDam72aStU6_xfFnM_jTvUY3ab9nF70EDlUtTGNYlXcnS7tsN6CsSPIA3Exw.jpg",
-        "https://cdn4.telesco.pe/file/ZlRjqfCo9r5lnwMPKN4EzP4d5gFeL8cSKQsse-S44ButLY45Pp3tenrae658t4R8JjMBIvBEK7Hg69rpNYMfymBz4BGhS0rzp_V227cPfFcayl9m-6aq3x0G_B-2qAJHd4kMFmVoX2H0efr6Po3cicmnQHLUzkRwMtgciQESXnhJwuHp_RPzEp2UNsVcS3dU-PSL40JNH9ffwgLHV_ZiLPFYfcZQH1J37oB_beZJeJ4aF8htCht8lfpkUvELZbF91teW-8jkYTgfd_xoQcO7DYipuW9AE_D4R3YelRj--ercUn5dz_w4sr676rjvoxViHOHDH8d3gJ6krGR8cMpRZA.jpg",
-        "https://cdn4.telesco.pe/file/DBT_x1geRaRc-6pt9CYyk_Q6Tkmu0ey1l38cusJ25MryiQ2Id-fSQ47T0vWODvyGjlb3rV606YsEO6qIb8FNQ104JzT230Uq26KEnJEftK8Ffg68gN2Gq-1hhebbi7vHxOJQpyGtgT7Rb-Cf5KoM5CWKKZCukGidhMXZx6jUTVExsdiMx4h2C3rGfVSca815z3a-ogdPzeRmvoiZsvRWkHFkxuO95aE2RhcVlzbANO8kKI3KXO1mYn7aK2WfdYBYfTsRuhyYFlxPEhUhhzuFiJ9Ac59WoPPQczZyMFsohMYb9XQsWqubqKJLkqCTYl_OtFyCLLyWZcCUx7rPKYEQPg.jpg"
+        "https://cdn4.telesco.pe/file/Pplsk1xuMOdlr0XbBlIrDPQZxyv0zrKGXao5Y4uSF7O3ZluMp-B1-lkklf4tbotSVOTCtwOEIHEkkBX-Wx00BP9ZqBwrHxjNdcW-ZRNFM_G4tRZDrsSz8AqVGXAMWByf8lfpnku1fViCFQC9Iw75X8AhI8e_dY6gdyECkfsGEZHfDe6AUHYHtzVx8AC8unmDv-nZCounG7z7xMeHj6kQddLCLOQo3FtzwnWYcK6Yc1Xx2DjW-SyYrQWHTlU1PDELmhCw6EDIqxSAn3Qc6Z0gJfCHFSACOzFV4_kmXkhKWCfN-sGQdrcYTW35ICDrqXJTJ-ldus-GBbsM1Mbqb_WB0g.jpg",
+        "https://cdn4.telesco.pe/file/cS5P-uhW4yel2Qo4EIH1S1fwAMWeR3fyhvhBvMjRiTIzOe3McS71PntHL7sMyZVq3hYtEC9fiMJeglm6lgV2C8Vc20b-jlHvBy7IKap9dVoDokjUk_7JU1sLBCa7Y7R7zuggTRyx0wzYGaMmtoUe1BodOpkAhgEu3Ap6wpn5UOVlpTpr3VzFqVw1PcS0rTYpBqTL-FFWHbx9AWvUWmyq2BHDRCIxeMjRrRk_XR1pEX70g2aSKXOCuPHEcjyrjtNv9xMLHFA643Msi2WNw2mEy6vHbggRooO-4MH4RsOpx6b2JFF9EKukS9XLaWlfjAyqap4LiIFjeLJdNFOJ_pgaQw.jpg",
+        "https://cdn4.telesco.pe/file/QrRMJZj2kz_eY8f1EnYb6HS-xSx5dVyO2HlAp92iJYaohngu7AiOa6fGRzyrLjJUkmkDmSvJKFyrECrRwrP5278bUHyIlXjTv6pjsP4P5TIKaVnuqaW6yj2aZPIFa5Jv8zIYvT3ZmToHxrxhloN_P9AJlQtixTJUZQ2mqw1TLGt7TCFLV2cykVseDOhijV7uiO8tNx9DfLO3ffz9R_rzpdlq_SWCzC3iA0_e0EpbsCsSRQ7K0qT3m9NdKj0SV5kRYoLzfOX2zhp1UeGWn2p1f0DoMO2VsccVEmdSKHXFPnxrqAAYSuEyOGsPqbYgtB-RMKnW3oYag70X0f0-KyInPQ.jpg",
+        "https://cdn4.telesco.pe/file/dVDBZkUdjPzUDZfNHJ_Bg-Gxkw5sjluNMUrQDxTWytPms5HGxm4CuR3vgPivC_4AxMHZvtBjA9-s710tOeIMHTaHQl4HSBxOBxl9ea-biu0_gevoFqArjtouLc6EmHHTXqCcYci-jj95lacrTaNpOkOSkakN9QZU_YGng1Cuza3jVcviX7V_VBCRMVFlSCtoAZzTZ5bPQpQ_Nc8cvhudW0tanjdgVnqw7dObIfk_PiUWf95cfF8mVewAENBVJkGi0HK69LgXUmmD5ECbr_yMbDVaHs8GkHd65zTMl03TFQgO9-Jhr57eL_8yICGKDapL6GEmnpOuf_6kkvHy_8-vOA.jpg"
       ],
       "title_en": "",
       "text_en": "By the way, over the weekend I did a little research (https://x.com/darkolorin/status/2126808005295673374?a=WMwt_gsqEDrEbVagfdg&s=46). I’ve played a lot, I play different online games and watch streams. I decided to take one streamer’s stream and slice it into frames. The task is simple for the model: pick the optimal move. All the games are winning, meaning the streamer took first place. I was curious whether models can make “conditionally winning decisions.” Well yeah, not particularly nice picks, as it turned out.\n\nMore details on twi. Drop a like — support the under-researcher\n🥳",
@@ -77,7 +89,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Ok (https://x.com/__alpoge__/status/2124997824802607447?a=SCmHHhkm-7QMRNuFI3k&s=46)\n by человек который доказал гипотезу Римана",
       "images": [
-        "https://cdn4.telesco.pe/file/pfgsRlpMsyWwafq3bF0o5GRsd-daGrBbrh2KTXvi6gcdsFEaNMbjOseVCh2kDUfiNoeTDaJmfJrRVwbKUOe1CZDJQ47TSt4s_Sk5g0qb40hv94pz8nyGEgDsosQcXtNuTCudlK8-mPfAmy4vL7YpZICErRWUhp4e5VRBT9M7OHFRMhn3pw_3_bE1tFsBmKm3BGyE1Jd4YSiOuUFjmrEg7wwBgVoN4T5dgBZdVlTEL71TOC7Ffk8m2I0QedM29KmgYJxWlo_-lQiSQ0xfPwwMpRfeRHmhd6KCzXswjuU6PPi8E2cKFIzn7fJ-tyGfL83vTlwFyL-yXoIKZXJjymVldw.jpg"
+        "https://cdn4.telesco.pe/file/KuPl5o0uw4F8Few3O3SnHnpwN7diV4A1C8ikyjXizZ4pXw6Xg76vEYccJxq-y5IxihskeokBSrLxFD8NauiSOzMdSA7cNFYfoidu7BfrWBrYCT8HZw4NdzCLOT24P0-GyvUGvp_8hzMnUXGCBpUTGbHO1Hn5CafP7ySQhTxDPJhW0Cs0IJn90157NUbRS5QvQjXHmY7QlbXe-hAiJPiWzq1XDprndCA54KHaaR_IVAFMVgh4dKPhPJOaNpJ0k-rLo_rOdpVwee2u4aydG_iBgKRYqgweiT3FM7mtfRRPsGI7d1MW5hTUpB-5cSbuLTGiAx-zlLBPSNuf7uHP-IZYyw.jpg"
       ],
       "title_en": "",
       "text_en": "Ok (https://x.com/__alpoge__/status/2124997824802607447?a=SCmHHhkm-7QMRNuFI3k&s=46)\n by the guy who proved the Riemann hypothesis",
@@ -152,7 +164,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Еще забавный \nэвал (https://goodhartlabs.com/honeybench)\n. Как часто модели читерят, чтобы выполнить задачу даже когда требования и результат четко определены(чем ниже столбик тем лучше). Ну лидерство тут понятно за кем.",
       "images": [
-        "https://cdn4.telesco.pe/file/k7rdMKOeBmoKpjh53E6fiBRPbkYYRaOwMImNl_6J3A3T5hP9j1qxe-EUyUhjR_kMaEeZUVhhL0Oi24tvX-E5Lt8eufSF--1mi7bcWTntE8gcFA9SoSEqUqfLw79ylo1rLaDMt8ffJqIrz_d439L7q3F5p4PkNISGwYaLz7YhJ0ZVSpOksrHUj73aAs6zRPV9RahwzcFcJFpKSUBUgKDsy29KWcCC9VHAAF82nM77cIKtBKETcwqBeqQ8-7mR_NdfZRt6rXrDv3Rm_63nrqVVGfMQPTAiN1AmmAAjVyGQYito9pPDdcucocS3uyoe7ltRSdYG9nJJFBbx55DCN3MxSQ.jpg"
+        "https://cdn4.telesco.pe/file/DfsBJYS1uYQ88udJRQ_JM0_oWjE8FEsJ32dxYNrdq7IhE6r4ozBOF8QWxlWQxc93A8Mvjr6kz6_DpjuW-KfI_hQY4Y64a6An2-c09wLZxYYbB_Y4cnT94zdp25afziIOhMi6rkeeV-ndZr5_fvsSkPQqmtHdKkxCJzjP3GOlFrd8s-8x6uE-JsrTdoI6ysalG6ftL8fT5N4mU5IqlfwzE7E5-kvkxv9KDnTcb59-p8tUI5RfVuATf8lj-gt3osWn9ACf3NyT-Ch5E7yrvt-ou2paUtwnGu_hrTj8RLUARQ8z8ULPnbhYoNkXzXrAIGY66mmvdWo_bfemClKL6xk1SA.jpg"
       ],
       "title_en": "",
       "text_en": "Another funny eval (https://goodhartlabs.com/honeybench). How often models cheat to get the task done even when the requirements and the result are clearly defined (the lower the bar the better). And yeah, it’s pretty obvious who’s leading here.",
@@ -178,7 +190,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "A wall? Или плато так сказать. Грубо говоря за каждый потраченный на модель ярд баксов все меньше прогресса. Ну и получается скоро начнется процесс конвергенции, но для других игроков он будет стоить очень дорого. Ну пока что дешевле тренить не стало.",
       "images": [
-        "https://cdn4.telesco.pe/file/HllS9tvyLq9EHQI9QX5zd5luzMVQHpZD0Ysdh_fn_sJ1ozIwp6bTnZK_GpZ_yuU9t1BgWP2HpjRQY7T02qdrQtRrKjDWdfXh0cBLoJLTdhIQMEyIGtPGamPvOPE9JQEIuwaDQF6bg78m5IfpuXEqOjqpZZl5sN1m-6TAPed6TOyH301vKpm9-tPWF2YsEX6OCM1ARuChsmW4kzR3xYp-TXTHEqHQ0qoofG2JpeVjnzCHNS54VkbxpYRzYJ1wo_I4W_PWopkCWWHpGWDHigaE0cSYbtxkg-mcOTQ4yKQW5BY5oFu9dletoIwccTuo6ZZ35-FruNKxkVhP7kuI15GQzA.jpg"
+        "https://cdn4.telesco.pe/file/jdHYFvkeaeo92JEyHvwfkigJTsiA_hETMmKsFSCmKcziOR9ejNwR4J9A7sJYuDqLSCGOTKnglvUcdKVHz-XxPvIB2ZTr9-7wcT7YyWSnq1_9zgJ7YM4w65xL9K3VY7wMUXKex1PSubPGvGXdAW8tnuHuOr97kmz2YEzhSVO9Izm5pUJ7q2e5ltboi3LCZs2SHNc0ptHXJ5zaQmjuq-k6sZJbXo_Hy3MTw79dwVfeV8yZ06ZDN1_sfZI7bKX6q16NQFCJ40yXyeHA5eCBHBAlML0wJQeRUXDAqIRNE64HBP1XBy4AM0M54-MLh4V1cT75inukh_JOS0iWNO2vVwNXWA.jpg"
       ],
       "title_en": "",
       "text_en": "A wall? Or a plateau, so to speak. Roughly speaking, for every extra yard of bucks spent on the model you get less and less progress. And so it turns out the convergence process is gonna start soon, but for the other players it’s gonna cost a hell of a lot. Well so far it hasn’t gotten any cheaper to train.",
@@ -192,7 +204,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Все (https://x.com/loresjpg/status/2118880329490637049?a=xZfXUzMnLP55I2lmVF8&s=46)\n, что нужно знать о бенчах и китайских моделях. Господа переименовали файлики в lower case и поменяли пару инструкций не меняя суть задачи.",
       "images": [
-        "https://cdn4.telesco.pe/file/NSAw_qc1NLjEgJpoUYrBwzJ6uwOVQrA8_RhV4dg7xACmqz_StdGE5uoFV381jr9LhE1m4h_BL9dCTXxYHY_u7SdQZO1WEKf1bZ_E69oHtP1Op41eBxkA2qr6RAvGQFC94elYuflH3Spoa5lHca8BLataD71nDs4qUc8TfZHYzVzHo3pANogcY_RmGfbZRAIovPfPOq3rv40fkdfqfZBA4NyURCNbA18TnlZp20JJHZWgvATAOoe0GxCO3DGpB6rrUh6TswwzTwZtGfliJjBYm3wrGmuFmyP0hJpmXrOosm3C8yRKXWCYN5kmIAhFkIOehVHdGnCzMVG9wbj5q46bEw.jpg"
+        "https://cdn4.telesco.pe/file/q6xWVPgxESZMU26fArLEK4MluGzwtdAUKhM0owgcMDjMUlbQWT89lz9GAM9plZkVhvZTHl1LVMIGlzgVbnnmxxPohPwW5jOtm6Ix_hxy348Oi5JdlRQPftociAUzdo35Y8fnf_Gda1OkHSCHprTh-lFt7O3jx7TA8mpgZB3X1UKS90DRqtsJ_5WXY9Il6TjPAdQ2dS8XFISeyQBKarJNxvNTTfRSnTlCepET1Z9x1EftOPS9rgKaEmK8ncLjgVy-Yy4Og8avE15kuzMz0vWKjORK2kFzueZVA3LrCkAaceXHm3lOivvzhVNEkNtqUeVydUuZUoV0xGbAdmkVuqCa1A.jpg"
       ],
       "title_en": "",
       "text_en": "Everything (https://x.com/loresjpg/status/2118880329490637049?a=xZfXUzMnLP55I2lmVF8&s=46)\nyou need to know about benches and Chinese models. The gentlemen renamed the little files to lower case and changed a couple of instructions without changing the essence of the task.",
@@ -329,7 +341,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Достаточно интересная картинка выходит",
       "images": [
-        "https://cdn4.telesco.pe/file/GvlaPrJKjCsfHqxLGqmynl8lvLDYjNIkSmqw0qWACGPjJ2wv8IKvMj6Wd304PY7vmOm1TN_VycNPALp8tbeGfTDJ4FFnTFq0GOq5ykE3s82Okfva5CYopeir6-7Y0vOL1MnkpxzWMJ5PBDV2aFhY49N_7GTLQsHlTCvQ65UODlk-ano_Rm0GxH3LITu-IeABaSHnPhFEcMPRg5-Aa-kukY382RGn39_2GiSHENZqF9g9wnPT8ONCQWz1ye2-ZrfDnlzRgCxHXfhwm9bTYjSEw6RnrYA-q7CMBXdx_YBGO4wfuISZiwbkFtNrd8TIadx7zRzosO_KC0X68Cq6c1muew.jpg"
+        "https://cdn4.telesco.pe/file/QE3oWffaIAL4gZTwwgUNwb5-A9p8JDDR5LTGRldOldO1YX3N92WwchXoIMt-Ypi2HbBA_abuar9aOe-saKVsc14EUrfIX6xoHni-RsDNn0MgiSmAJngpOPbwtDqdmTnaIg-qYhe1Z_Oeuv9z-vUggIYlTlgN95EjfGq9Izv1A5oCouBV6VY3pdlxeu2O-AI8lH_pxQkv5xNwSikpV92srDcMz1RPh0b0ddlMDL99jn8DIXav-7-_-Yx7IYL7dKAy3F6z--53JpFUlobrhGIdwHgDNW5XQ17QA1RskRo5ck_VEjSUp0daaMGkbs-ceTB7MfNIYXQDXJd-S85Pg08FIg.jpg"
       ],
       "title_en": "",
       "text_en": "A pretty interesting picture is shaping up",
@@ -346,7 +358,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Отличный пиар к IPO, все-таки там сидят очень умные \nлюди\n модели",
       "images": [
-        "https://cdn4.telesco.pe/file/keSbpFy4rf8sR7Z_vH84AjWKHQJJ3PUoQjCrewmYafk2XgrUIEB3s6hNbN-H5FiC7v4AYjk38nn8MEWEllTc1Lc15PCmOHh4RivaQw8qiVBJDIEIo1fQWlkV8shpOoSrQNVkrfbrBGB1e0xsEsLCfYyfMYihaw4XM79diTtDks7NoZPmKMJskfNthvYFm_Juzw-1t3-AfEXF8qX8VIIcNPbwUmWqQ8rE9vRBd9j8cj-xVVy27eU69furnl3s1giRvOklgBU9AQs9oLrVumMOjpamBTKnHEby6J7__WFIDIY20LrTdgop_Z3feftWgic9WP_gv7Mxd1WZRLkpKrf9tw.jpg"
+        "https://cdn4.telesco.pe/file/ftHdYJTiihxPYG_d5eE8TNlzMA446Racm7MFOLvYczBYO9Qodwcqg2pazocFQjArocpDzRF-But-4HKRHMf9eLvFwrJRpMgikUInBCudr6nA3sF5CinK2KQxhf2gdDJbMuUN8-jJKSQfWnQK8AgLq0gqLRCe-m8gI4_oGazNw3VALgxokrSjU-wzSK5nbG5OukmZTPTbbLvGJsWIZ6cM85VlsulUWPefDlZe3Q_nOQ71ktb4-1NMIBOUeGm0qC3jsMaQ6A1oshYJHZcEwlBGctjl1Cj_sXSPtF3faYxUtjR9a_TSpvWRP05CWGZr1pAnFRIbTdTrGXZNp3uXjZPxyA.jpg"
       ],
       "title_en": "",
       "text_en": "Great PR for the IPO, after all there are very smart\npeople sitting there\nmodels",
