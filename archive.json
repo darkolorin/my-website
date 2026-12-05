@@ -3,6 +3,18 @@
   "source": "https://t.me/chillhousetech",
   "posts": [
     {
+      "id": 1369,
+      "url": "https://t.me/chillhousetech/1369",
+      "date_utc": "2026-12-05T16:23:33+00:00",
+      "hash": "b680ffa6a80322ff8a1212ac8bc637795cd4c8cb798dc20af7b9b3a6f1d6a1b1",
+      "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
+      "text_ru": "Если кто не читал, то \nвышло (https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)\n крайне интересное чтиво от Антропик про претрен и прочее. \nЯ напишу свои догадки скажем так, не только на основе данной статьи:\n- текущие модели уже давно давно слишком крутые и ими нужно учиться пользоваться и для этого нужны очень сильные специалисты, так как модели это компрессоры знаний то и знания нужны чтобы их извлекать в нужном неправленим (пока что)\n- никакого улучшения в архитектурах нет, только чистка данных (с оговоркой - значимого улучшения)\n- даже в рл похоже что только чистка данных\n- самый большой толк это ускорение проверки гипотез в рисерче, вот там все идеи сотнями и тестируют и тратят на это ресурсы gpu\n- loss (на что собственно оптимизируют когда тренируют) не видит эффекта от RL (это прям важно)\n- компьют для обучения(похоже с rl вместе) переоценен, все текущие топ модели получены скромными ресурсами (для понимания: кластер в 100k H100: ≈ 12 дней на пике, ≈ 30–40 дней реально и при ~$2 за GPU-час: ≈ $56M на пике, ≈ $140–190M в реальности)\n- rl вносит хаос в alignment да и хрен с ним",
+      "images": [],
+      "title_en": "",
+      "text_en": "If you haven’t read it, then\nthis (https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) came out — a damn interesting read from Anthropic about pretrain and all that.\nI’ll write my guesses, so to speak, not only based on that article:\n- current models have for a long long time been way too badass, and you need to learn to use them, and for that you need very strong specialists, because models are knowledge compressors, so you need knowledge to extract it in the right diretion (for now)\n- there are no improvements in architectures, only data cleaning (with a caveat — no *significant* improvements)\n- even in RL it looks like it’s only data cleaning\n- the biggest win is speeding up hypothesis checking in research, that’s where they’ve got hundreds of ideas and they test them and burn GPU resources on it\n- loss (what they actually optimize when they train) doesn’t see the effect from RL (this is really important)\n- compute for training (looks like with RL included) is overrated, all current top models are obtained with modest resources (to get a sense: a 100k H100 cluster: ≈ 12 days at peak, ≈ 30–40 days in reality and at ~$2 per GPU-hour: ≈ $56M at peak, ≈ $140–190M in reality)\n- RL brings chaos into alignment and fuck it anyway",
+      "content_kind": "text"
+    },
+    {
       "id": 1368,
       "url": "https://t.me/chillhousetech/1368",
       "date_utc": "2026-12-01T17:28:57+00:00",
@@ -34,7 +46,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Топ. Очень логично. Реально ученые получают мало мотивации в виде денег. А вот AI компании как раз видят в этом пиар и он очень дорогой.",
       "images": [
-        "https://cdn4.telesco.pe/file/k6zeXWTZdTS5JrE0MUbZKZm65ROIOOsDmeHReXpR0tjND6MAIxXM_j1k8Dl3Xmv8asv0dx5WCqS3ulnEMxGyqB8tZeWCTRdXxZwlm9earb5uhTVUOjFltrFw5_D0mECGg6H2vWf28s9hodKg9PPFqNEp-PtL8e3Kvogeo-PHfbmBpvpWsR2G69wACXv8D2av_CabdxfewGUuuG2xE-KISYSS0YVubN7QoQFrlYKOPNYpr4FoDWsVTQCMriRLHQ3yYNqgcHDwKl5u-RcU2QPOnqLY3sSGvP1uhe-wqXCqtkHLOHrO2MDxukWaF48BEkznxc_3tH25j18Mcgsn4U3cwA.jpg"
+        "https://cdn4.telesco.pe/file/Npf2rNc_vchwu5E63uuJnlqIfrW9ZDgScuFqRZqSI1yZdh1PfnGmH7en9uAWV4ig6MuQZfsGmajklj126X_9aJnYJc8Fz37i-UGR6ai18SSEUr0pvsaITn-0s7S-oSbLKOKD1R6GuCW0JSNFy38AzLlzJ0InQ3mauCMw4LHBr2rzqPmqpWkYlbF6ZTbI_E-H-KePTfaZOMqYQWof3rJBRzAcCgZQ_lYRnrWCLYFidnutiM2jch6UK0RSMQ00-yfKyOIvRb9YNzCEaUZt0DNqIZO7090GqrS4J1m0k1WQhOuBSnSpbRRfzkw8nCHeU5rWHFtTScgO3NzqszahnqMvcw.jpg"
       ],
       "title_en": "",
       "text_en": "Top. Very logical. Scientists really don’t get much motivation in the form of money. But AI companies, on the other hand, totally see PR in this — and it’s very expensive.",
@@ -164,7 +176,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Еще забавный \nэвал (https://goodhartlabs.com/honeybench)\n. Как часто модели читерят, чтобы выполнить задачу даже когда требования и результат четко определены(чем ниже столбик тем лучше). Ну лидерство тут понятно за кем.",
       "images": [
-        "https://cdn4.telesco.pe/file/dTkt5XPJzXgKxwrZJw-M2vq89uAKyq2_7tFK1UUq19wc1v-XpnUDnfiY_DOCKUnok-kmtF9o2xrObs61s8_dv1UXqKhTL3gU40g6AEtNjDXaZBQBe7Na2sN51E-lIXvWt3iKaMLa0n6VJiKjMcI5UYPAV3WAcKCNGQM_jKGbbB8gQJ_GLEPxKiMTnau2iTxew7T9ZP6QTOVGL39DXFYW7xSgEWm0T1c1fuqlXDNIjdFdTpGMill6jiUUYFgpS5j0xjNYoOhg19eKMHweRwZoEqKr8-q5i9RHNN13NFwMGbVET9PGxLuqZqrGfKZO9tkxmRDbDm0989YJScUqwoJcyg.jpg"
+        "https://cdn4.telesco.pe/file/tjpFdb_7IMAJjILv8Iz_mKyUsjgZVUnF1n_nDuj1ejNrfJhQW581SiXkH991dX33qALMVOvz3gejb7eLjrT2SouX8wJFOP_9maU6oeO61YxAi-1r_vKKJP6tdMBq5VSX-flbk2zuHA7BeKib8_6nVRbYTxfIjk4RPP5HRBPjFhky10yXdTIaStEx14qokciOlwPUOOhKMv61_YSdKyKLp-Jmpm-axLtKTSASYCrjIPxo9iPLUlIVz42kM7eYrKobBMAwQGo2I8WfmCEk67DGInh9r53hxlpW-oYrY4kNL5d7aCRiPKxqv4jahnDaInKlnGNtsbMS3eTt00cdSIB2ug.jpg"
       ],
       "title_en": "",
       "text_en": "Another funny eval (https://goodhartlabs.com/honeybench). How often models cheat to get the task done even when the requirements and the result are clearly defined (the lower the bar the better). And yeah, it’s pretty obvious who’s leading here.",
@@ -204,7 +216,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Все (https://x.com/loresjpg/status/2118880329490637049?a=xZfXUzMnLP55I2lmVF8&s=46)\n, что нужно знать о бенчах и китайских моделях. Господа переименовали файлики в lower case и поменяли пару инструкций не меняя суть задачи.",
       "images": [
-        "https://cdn4.telesco.pe/file/bRGtjRwfyZoV8MPn0ME6tHoRP9VjF0eDd2FcTxucmW_iPQOCJ0JA9nEZd2g7TIkESYM6M7ERGFkI2axt7VlYwuC0YMqz6ApYNU8jgai0ferAS_i61I05WLhG8Jn_5rO6WSuZJTQoZDFVXX1ZqGCPXeGnlRgwyneJQfRnhhGX6N8HT58sid1w4KFP1NQ-2QucU90ll3T5hsBf-Qg2yDY2cUjkzvU9vpxmqtVM6UO_QZzFpyH9GeKFS-J6n95PoQbn48JXggKCSkrr2CL2zAoVoSLoCYSPoQmslSBQM0rkQeRBZo78oLs_lihpchCC_i0SL5fg6MKyZgM0uoVsoYsYXw.jpg"
+        "https://cdn4.telesco.pe/file/hGHLSYGzRQq9QUTifwH7drT_KSBzYQhG-Nt-gehycBmSQKSPx2YPQPaMAjymNBJfCP6pdX1NgvJaNxh3ERZ0thvG3a_kGrYidZ28UnwhDBbtKu40p59gB09UzQk42ng4HdbUJKbXOlMwr-8nBOico4YmtJB5nZvfo_qfmEEuYdcWpcqhy_Ab52ybsA21aWFcIgE6dA7CFiwlbBQM9wWSKeIEHSlbIxnNhaRGkYK9eUgcg5A71sb4tH9iwYY3qhUdeEP82ckbQe7spjgFIlxCwbNFIWR82Y69xtoerjAavT62UE5dhy6ZvJh18hLf5A6zpHSFqjtTJUui90CyCw22cw.jpg"
       ],
       "title_en": "",
       "text_en": "Everything (https://x.com/loresjpg/status/2118880329490637049?a=xZfXUzMnLP55I2lmVF8&s=46)\nyou need to know about benches and Chinese models. The gentlemen renamed the little files to lower case and changed a couple of instructions without changing the essence of the task.",
@@ -341,7 +353,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Достаточно интересная картинка выходит",
       "images": [
-        "https://cdn4.telesco.pe/file/H-WEVkQCK2HjgyYZMEqgxLIDq-tPrheNLUQhi5Bg4him53P_rIUxlGzzzTiE1SpLxIwWnB8zgpkxEjmB-RXvlgU9wM8wTbSNM0rZT4QwqCzEb3IvvTgPu7vt-qTkVYyXAO3o4SGEgojzGu2cLnoiSQp7FSUDZcjuefvRIjFT7kPscfHMVYexbWWaVYa9sRx0K0CumIYw9pTOs-QpUksQobd8qZslINpZJGRQNnIP5BwJ7Z9nYT7SmNtfCs9-zvbqVTAz8sG868JBaAxQQPFgSq0TjaMTy52EuVAcLeLgbCxCpjbiijNYgGFBK8wmwqVEpi85jZ4Q62sZoVH9WdwTDg.jpg"
+        "https://cdn4.telesco.pe/file/lyvZ9mZImRUT1f3J9btVwDzy12ay4KIBIyaAZUahI_tZ4xybmFU9Vs7YnIJpHVlfMmKF3VkQ-kbhuFVF4dO-GuC3DgaT69dd0WiWIKztvNryoZfc1w3-MV1mbMD9VSCXjMdREOwtGsxcQKJ7PonDHLqBvI_wqBM00O65ujQqJxiPq75BsaYO2k74C773P91TI3EH2_Inr6DnVIbhsavSENi9U-XDXn__4WQENe5ITzMZCX8Im71s2-LyQFweFhivpJAME-ZoZRuxqzEzyMGIA-eJc0pSnqHkfZKd2gsNO4kvYEE4y3J54Akk59-z7teB7VM6C90TE4vX1aq9wH1qdA.jpg"
       ],
       "title_en": "",
       "text_en": "A pretty interesting picture is shaping up",
@@ -358,7 +370,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Отличный пиар к IPO, все-таки там сидят очень умные \nлюди\n модели",
       "images": [
-        "https://cdn4.telesco.pe/file/D1L3yYqHatHcXrlsOXUXVCCjfN7n8dd753-vNJf8k1fgZFl8k8pDNajNbTDTwKAsuNt_uWDt01867XwMReLdjrzz8WRxPh8O3fTZBOgFsyuZnsl8N8k9UC8NnhBYsW9hytM2LMqUZ5DqGLF-DoLnxAPA3Pjs-67Q907n56PEo-cU8uFWZLzBBkvjWOL9c9kHZQm5qW6AOYIDU8OxtIzPRT2_OO3CtefHeqEouz6lqLSoSx5PPIMFiEwFO1Y2NyZHM1Mn4BauRer2IPyO40Vln_shBPczlr4tCxhM41Xh-tEsPJqY4RzkKlVQEGtM78RMuaGWYe5I-4n5iDiLC5Zt8A.jpg"
+        "https://cdn4.telesco.pe/file/jgIj5O2CWNvznqeYGSJ26OGXSuo7fUCyiH5txT1N96sN7FqYzfNl77WXYEAV4xVVPlFCXc4qE6YgnYmk9nbOqY1ydakw6FZ_uKcuKjcg76YtodD3u78ceDMzA1gaPxX9gOx_-Avl5Rf5eb3WwTetx9jRLRNj6eauEs0WB9JocgxAPrsn_oTjXw8LC6Jdy5isag4Q9lRgVRl_YOYT61NizXEPn8RFLTdrYLtkjM6M4Qdk8-LzKddvup_p_w15MAopcb5uIwhP2WSiObzkA51jreoWz-OB32M0nhFrF5sweqg7L6wy_-0JGwrI1XCPRC9cXl2z6V7D86GtDsYW6Ynpug.jpg"
       ],
       "title_en": "",
       "text_en": "Great PR for the IPO, after all there are very smart\npeople sitting there\nmodels",
