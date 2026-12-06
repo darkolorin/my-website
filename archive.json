@@ -62,7 +62,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Топ. Очень логично. Реально ученые получают мало мотивации в виде денег. А вот AI компании как раз видят в этом пиар и он очень дорогой.",
       "images": [
-        "https://cdn4.telesco.pe/file/Npf2rNc_vchwu5E63uuJnlqIfrW9ZDgScuFqRZqSI1yZdh1PfnGmH7en9uAWV4ig6MuQZfsGmajklj126X_9aJnYJc8Fz37i-UGR6ai18SSEUr0pvsaITn-0s7S-oSbLKOKD1R6GuCW0JSNFy38AzLlzJ0InQ3mauCMw4LHBr2rzqPmqpWkYlbF6ZTbI_E-H-KePTfaZOMqYQWof3rJBRzAcCgZQ_lYRnrWCLYFidnutiM2jch6UK0RSMQ00-yfKyOIvRb9YNzCEaUZt0DNqIZO7090GqrS4J1m0k1WQhOuBSnSpbRRfzkw8nCHeU5rWHFtTScgO3NzqszahnqMvcw.jpg"
+        "https://cdn4.telesco.pe/file/r_pECxMoTiOJxDzTil-01i2XjnwIBCPFgvkSGOYgYFSS6ba7zj2-8FyRtUhiaWpfKl-Dy5K9pDSglT5vsP82yz9UnQ89R-Cq3W6DBr2vKMfi9kOAh60BEzbjvCRf2GK-pTk6RYcUUE0d3y56ZIMgvoMmPg0P9_mXaxb1pLs6e38LmEHw2sQMN977NYGZ2W6pp9yff8EEc-5tBluGaeXETFff6H8kpgTxgyVdHPFsH6FfobSm1XjNY9XA2gh_noMBDsRXzjwzARqzAYny95dIX-UpWvFukl97Df0lbvaMXJ-fO_VMIZP_avlg0DUb7x9y1sYPLuZQbh2cxi9cWyZsmA.jpg"
       ],
       "title_en": "",
       "text_en": "Top. Very logical. Scientists really don’t get much motivation in the form of money. But AI companies, on the other hand, totally see PR in this — and it’s very expensive.",
@@ -192,7 +192,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Еще забавный \nэвал (https://goodhartlabs.com/honeybench)\n. Как часто модели читерят, чтобы выполнить задачу даже когда требования и результат четко определены(чем ниже столбик тем лучше). Ну лидерство тут понятно за кем.",
       "images": [
-        "https://cdn4.telesco.pe/file/tjpFdb_7IMAJjILv8Iz_mKyUsjgZVUnF1n_nDuj1ejNrfJhQW581SiXkH991dX33qALMVOvz3gejb7eLjrT2SouX8wJFOP_9maU6oeO61YxAi-1r_vKKJP6tdMBq5VSX-flbk2zuHA7BeKib8_6nVRbYTxfIjk4RPP5HRBPjFhky10yXdTIaStEx14qokciOlwPUOOhKMv61_YSdKyKLp-Jmpm-axLtKTSASYCrjIPxo9iPLUlIVz42kM7eYrKobBMAwQGo2I8WfmCEk67DGInh9r53hxlpW-oYrY4kNL5d7aCRiPKxqv4jahnDaInKlnGNtsbMS3eTt00cdSIB2ug.jpg"
+        "https://cdn4.telesco.pe/file/YcqntdES7SJoid71ER4n7pBz5yUdm4qP4Tyfu6qj_7kWz9ZkncIezlK8pRkWdXErGpgcPy8R9NFwjnETUGUPhr9DAEIHVimScdb13MQ584eQAvv9YwRK6cyntpaFLggXuE9tJVn22uyWBM4LYksG0ery4H6_a9KBuZSccixfWpFcC4TRJnJxRBkXGnZbhBvcYKmcdZfqJQntoa0XwQghmZQMLcPzowPDF6KB4SxghjrGR3dMAWY_0A0k8LDmpm17yL3h9xpbr05BacKn50RmTQjx9PugDc1vQ8sP7rMF5ZR95A_3w4wxBmNyvV7Pyw-4ZcJAwDgTgityKpW3lkxFGg.jpg"
       ],
       "title_en": "",
       "text_en": "Another funny eval (https://goodhartlabs.com/honeybench). How often models cheat to get the task done even when the requirements and the result are clearly defined (the lower the bar the better). And yeah, it’s pretty obvious who’s leading here.",
@@ -218,7 +218,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "A wall? Или плато так сказать. Грубо говоря за каждый потраченный на модель ярд баксов все меньше прогресса. Ну и получается скоро начнется процесс конвергенции, но для других игроков он будет стоить очень дорого. Ну пока что дешевле тренить не стало.",
       "images": [
-        "https://cdn4.telesco.pe/file/mP5HB1hczrTXe_DSLEyc8uZrrZybsCWIQWIlrow7QKZZ4M8arLibIRObjlbLgMQtc54CLCGcbvPD87q8ysttZ0mXQEDjg5flcCzkY-aWdulQPi0qY0kWm4P6WLfFXk26EoPGJv12hjzv3Avfi-tvG8x0zkesbN5kEc4JV7yJK0uKGj_Cy1kgxX_cUntM97SYodM962BRQEacpLcgwuIjFggAjD2JJZDd6PEqqlLjwFaDSOdNoZuiRMU_SomKaR_6Em8H-Jl0NPsU4Ue4XceAu6PoHsUvPpn-P-46QOethrXWtahmPR1tD-qYDxrIULxE_7PA0fWW3LbLmj4csk8nQw.jpg"
+        "https://cdn4.telesco.pe/file/mQxb6vl27SfkhVgSFEk5dK7zCXzo7ESkAUG5J53WcCgFSYoIkwaHptURtwaL2r8KcAirE2qTe_nITEBs5K5xsQ89SqPuxXRo4bGSNeDC2-Cq2vaE_kRbxoQVVI2gfiPX1u9Vnrkj-e38TBNXGMjNkEZBl8_dnTOrpOEBD5fjCRW1dC3hE53_MG9a7E24nn6fUy5zrDIXSWz28j9dmCAtdBAL_xbU5SQkqo7aHcmwkD59ZaTMJ-rsYvPNNOF9s39rWvW5YxgaMFASsdz_cyGOe3h4pin0y04_0YJYpk4MDWQt4Vqa5maHT2ata8nvSS_1umJ80xBTt3GNCroiYoPX1w.jpg"
       ],
       "title_en": "",
       "text_en": "A wall? Or a plateau, so to speak. Roughly speaking, for every extra yard of bucks spent on the model you get less and less progress. And so it turns out the convergence process is gonna start soon, but for the other players it’s gonna cost a hell of a lot. Well so far it hasn’t gotten any cheaper to train.",
@@ -232,7 +232,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Все (https://x.com/loresjpg/status/2118880329490637049?a=xZfXUzMnLP55I2lmVF8&s=46)\n, что нужно знать о бенчах и китайских моделях. Господа переименовали файлики в lower case и поменяли пару инструкций не меняя суть задачи.",
       "images": [
-        "https://cdn4.telesco.pe/file/hGHLSYGzRQq9QUTifwH7drT_KSBzYQhG-Nt-gehycBmSQKSPx2YPQPaMAjymNBJfCP6pdX1NgvJaNxh3ERZ0thvG3a_kGrYidZ28UnwhDBbtKu40p59gB09UzQk42ng4HdbUJKbXOlMwr-8nBOico4YmtJB5nZvfo_qfmEEuYdcWpcqhy_Ab52ybsA21aWFcIgE6dA7CFiwlbBQM9wWSKeIEHSlbIxnNhaRGkYK9eUgcg5A71sb4tH9iwYY3qhUdeEP82ckbQe7spjgFIlxCwbNFIWR82Y69xtoerjAavT62UE5dhy6ZvJh18hLf5A6zpHSFqjtTJUui90CyCw22cw.jpg"
+        "https://cdn4.telesco.pe/file/GK9p_u9H-nHIyUje0c3GHPATaZNXuLOMdhL0Gjp7sAuBjVclxSZT9ELY6KEfXn_nC8nW-ajSbklvhOfKvI0iqwaimr8LMgR7QV3YSwNOWcAZ-PSaD85g5LHm2tqq3DJY4q2YoicvSvCEaFjoyf9EEsvSUdKQi47H5t0-3Lb2OMtPFRPaCeynK-FwLf_8g2jRB7Ufcqg-uIG1rC6H81tHBypk58KevX8UgZmAZpFpjOFm4g6rU3guyi-XWvrNNvXcyXqSugOal7yf4iHfMPkDLN1rO2Y14Ql_qziQFSdgMxWdMrLNOcSE0-_DqswIV5nSJRK-7yJcMRZFgqbylvXghA.jpg"
       ],
       "title_en": "",
       "text_en": "Everything (https://x.com/loresjpg/status/2118880329490637049?a=xZfXUzMnLP55I2lmVF8&s=46)\nyou need to know about benches and Chinese models. The gentlemen renamed the little files to lower case and changed a couple of instructions without changing the essence of the task.",
@@ -369,7 +369,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Достаточно интересная картинка выходит",
       "images": [
-        "https://cdn4.telesco.pe/file/QulCW_zigucg1FHBXEdlRKw2LsK0cyhp8imGsh0aPA4v01r2GFcXSUxn6kLsL9Q3QFGmXJxD3as7lbw9dEYBsAPUAAZU8YH7sRvSYgcBkO5MKJn50_YT4yqNe0plREB133KyF6l8M4r5BrZ4uzCsFxWje7fDNXzARNBbwzFgUpifBcY5EyJADwxd4UNloHUrf82b8YeTmvQLmz_2KsYhzjhK-ydWEMkZEMNncbiuE_WtJ5lLm6xr-5Dfw3F8ss37DXdbzkjhlsAkJfsQnuXwtniS2bG1NYKygSRWQRCpQWbmKIETDt-ip7gKqRZI4EDNFcaqVAYIaRl8uJsffkUskA.jpg"
+        "https://cdn4.telesco.pe/file/SCuHkwtq7zL2VuzCIPt0qczzvr2VpZAQPvHZU3G5ql_6w54wm04TPSnEtWyy4OwMOP6wNbYU_V0LxY-0wz6pADIaHGZg25TULNz9UwSS6k6y_Vu9WkZE5wnI1vZ9UlFuuxpJhR2A0TyWUw_qk7mTgK2FQjQB69Vzuh1ix5V-zPh58xktJncG5Xf2ns6HlBDutzbdjRwARueyuRYD_6zlBG-vxKmxV_bYO2A6zbu0jxyfypTCVTqbQ8UUDZClo5uOsAWjf6CeBwbIO2ujv-jWNdhiLqGEmddjg64N3nmMtEvCvahgazQueFOu9JRShid2ix40DeBJqxQkq3OscUJ69A.jpg"
       ],
       "title_en": "",
       "text_en": "A pretty interesting picture is shaping up",
