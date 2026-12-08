@@ -3,6 +3,18 @@
   "source": "https://t.me/chillhousetech",
   "posts": [
     {
+      "id": 1373,
+      "url": "https://t.me/chillhousetech/1373",
+      "date_utc": "2026-12-08T00:20:54+00:00",
+      "hash": "806f3d718817f2e8190d8d747bf47c2369e7bb3ed9b7fe43d9ab28a21b6be491",
+      "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
+      "text_ru": "Я все мечтаю сделать агента или кого там, чтобы нарезать ролики из кино и сериалов на ютуб и тикток под музон с субтитрами и фармить лайки \nЗакинул (https://youtu.be/X8_5GywFv0s?is=zwuDeTdGVvUiDU7P)\n и отдыхай",
+      "images": [],
+      "title_en": "",
+      "text_en": "I keep dreaming of making an agent or whatever, to chop up clips from movies and TV shows for YouTube and TikTok, set to some tunes with subtitles, and farm likes.  \nTossed in (https://youtu.be/X8_5GywFv0s?is=zwuDeTdGVvUiDU7P)  \nand chill.",
+      "content_kind": "text"
+    },
+    {
       "id": 1370,
       "url": "https://t.me/chillhousetech/1370",
       "date_utc": "2026-12-05T22:45:38+00:00",
@@ -10,9 +22,9 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Из наших \nрелизов (https://trymirai.com/models/trymirai-qwen4-35b-a3b-m)\n. Доехал Qwen 4 moe для вашего макбука.\nS версия даж до 16гб макбука\nЭто лучшие кванты по соотношению цена/качество так сказать.",
       "images": [
-        "https://cdn4.telesco.pe/file/q8TnDajksoZlTcI1_TB4bWTFe3tnTcq22TK9o7RlJTVqfjNky7PEiLAgJcOiS4X4ZuOP78fEwfe1EnVombUxYT_BRpIzThENIZ9cI44ljp_c5O29yFEGQAeUAtPA-3Non2OKqVi5xa9EJfRwnRb9Bo--jKBquQifRyF3bqI3NW3CHxqx2vGPtuKl2MIfzcJhslMSgnD8JrUVc_4lszULZ1MuaXXmodLQS-_fEtjEoPABQrfIzsrJkYuc4CN9C3M05r2xhcjyF-zfGW7rhuxb61lYMc8zn6M0A7hG7oPVueIe6tkqKxRZvdsA0fosIQNBsC_UKWjOyIgSpCwRpvcpAA.jpg",
-        "https://cdn4.telesco.pe/file/KWZVjw-Jaj_shRNbpCGBTQhl30eupGqNiuviHe5pL8H0hA1lgJt0d_NVfVhXFOjIDQ_EPpxtOaA1LPrIqLt9QipDykhhHpP4OU7T_rQNjjKHiq-lc-1Sx3Tcr_tkNQJc2rCD6i3Dp16A5vjyM1lW6zt9KcDR9JaWFrjhMXtaLcqJixU-QlomjUyu1paR3tVCTWevvLSaLNU5Kvhz0kOsT1B1-Lq8CIb6NuaRWWau_taNGhtKfAQI39Qm0dN0gZVnRO1OcN9iG1fog-D11eYa6BCojH_auSgBSlOpqGLEqOkpiOYKeHuXnPb0nl8PBqcMQkMrBWbpf3deJcZlqhsb1g.jpg",
-        "https://cdn4.telesco.pe/file/WFgqiRZt1IPd-xxNqpDp3jxTUCyztF8q5gfGwyShJ52C4_NltGCb8g98sKP_QomMQ3YK1_WMx0GXROFTQ0LqL6tnaEw_vwN4SUzZJSliG9QYIIMVJDDc--iEF-IW2hfbds_vkf7IXfdupBxDBkhSODGT566IcGZBfydNZZURnsb2A8XeHYbeWdCrLhaSC1FDOgDpqu7CEBYwBf1ebVyYjo5wPmS9gM-PHAcxlc0f4eCg5nFl8w1WzzWwXr88gWNa562lpvlet_rP0xu3nz2urL2z7lZr4fawB_cOScUG8yiPsgCV0MLJjiH91ph9ji-9_5MDippXvOotLWJdA2N4tQ.jpg"
+        "https://cdn4.telesco.pe/file/tC2WGtFs78bdKzyGvJ84_5KePDfPE_qA8LiY9Dk7PPp59iwF4q9ozMumiAYEbeHtWWqpP4qMH4pop7JsmsNl-47kBsONI0PT3cF7p6DK-Bd1A2Jo4964ZQ3902F7v0ZAFz1Ish_kZLnFm9um8hqp8oJWSNz6U8viq1mJqX06E3ZFeXIW5kkdFZKXpsuesiaFRVhGL-kK3iEGlVyFXLKinNzbuWoVDcIPiPzKZyWJUsYPFGUqgZj99f_BiT47id42ABDe5b7N6tlPQbJ8g-HUvCWqAMfwljrO3x7rtTAeDTgK6V1ZTOrz6188mumK2qXsSd_wjgh11nL5ZyHg4rsFbw.jpg",
+        "https://cdn4.telesco.pe/file/hm74tru4oB8iuZ_ydgkySBdmrwAntULsD8YbV_hi9e3ABumwGC2CPz_-0Q6QhdglsaK56HAYBGstcuNCMnRl-oi-YwP64u-BESON5BXBHcvwEhRajY8_89dqYay87xFvQo0UWed5OPzxNRH12eBYxTPikRzO-nmr8l6wMYOQ4ZRk0eiSEtBypqnpyJ0sZq0y0f6TJxoOV8jeXehNuaKLpfMMJZi10320ED0vest7JRALcpTMRVkLpHayvuQRMS-Fzid1F15SMeFx4TogItckAEEjVLjoxHouERg_-Xh7vpgYrsGxpfBbdPX9gBDpVTzddgFaP4BVK_LenFYuZ5LdiA.jpg",
+        "https://cdn4.telesco.pe/file/uL1h5YXfynRvMpk2KaH5uq7RLmToGzcK1mpDsqzBmwuPW_i2dLs7aFSO38APKlgFql1-t4FrLKuOLTJfmNBVHKv6YfHGGduLDT9NypYyPFRzwYBJ8pgAZpbzke97rGTHJjr7Z0yamm1StkXyIlRFNsLc_iIWLCFNAIfo2cDtzULQHkaPR225mpYGxX0K4LjsW_YNayz8buiJjj00Id4RzIsIfQnX5l3LE2Fjpq0r9F0aoNTZK7B7wPccvIn4VAkZbDTAlQEiXaNnqhJs5adlYRMVNxY3mTmu0AJVVGQJ2J9hm-EBwKflKlYYf8gBOhF6TqCaAR3OWhujLQoSfos8DQ.jpg"
       ],
       "title_en": "",
       "text_en": "From our\nreleases (https://trymirai.com/models/trymirai-qwen4-35b-a3b-m)\n. Qwen 4 moe finally rolled in for your MacBook.\nThe S version even for a 16GB MacBook\nThese are the best quants in terms of price/quality, so to speak.",
@@ -62,7 +74,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Топ. Очень логично. Реально ученые получают мало мотивации в виде денег. А вот AI компании как раз видят в этом пиар и он очень дорогой.",
       "images": [
-        "https://cdn4.telesco.pe/file/r_pECxMoTiOJxDzTil-01i2XjnwIBCPFgvkSGOYgYFSS6ba7zj2-8FyRtUhiaWpfKl-Dy5K9pDSglT5vsP82yz9UnQ89R-Cq3W6DBr2vKMfi9kOAh60BEzbjvCRf2GK-pTk6RYcUUE0d3y56ZIMgvoMmPg0P9_mXaxb1pLs6e38LmEHw2sQMN977NYGZ2W6pp9yff8EEc-5tBluGaeXETFff6H8kpgTxgyVdHPFsH6FfobSm1XjNY9XA2gh_noMBDsRXzjwzARqzAYny95dIX-UpWvFukl97Df0lbvaMXJ-fO_VMIZP_avlg0DUb7x9y1sYPLuZQbh2cxi9cWyZsmA.jpg"
+        "https://cdn4.telesco.pe/file/H8su0G7W69TUmNiLUz_8qDX5tDSTBZF5IfTl6s78MQ30WythIFRbEqAadRLLiRvyyMuzX57kE2vJ2le3TiUx4rrV3-5yuh7BLJYKo8eMFO2eRLOlz_1BVn32NJSWlpWvBha-hUgkKy_gZSTCr-UMCD5idkUA6ZfT8V2CE9EsqT6qPLIC8_0mqBgLD_bOPcbZ_b7ZzRJwg3Z8zwNkeJhJvb_c91pDyNaEKuOzbkKRw-gUrxeFo9HfBxG8KjoMrq_BITBTpFpw3oMYQRmYPYYbPFj8GoGncVjhEO4PUwSs_ZQ6UgMknfoDyZp6rE_FpU7ELk92839YhynQsCJe0V0ohQ.jpg"
       ],
       "title_en": "",
       "text_en": "Top. Very logical. Scientists really don’t get much motivation in the form of money. But AI companies, on the other hand, totally see PR in this — and it’s very expensive.",
@@ -76,10 +88,10 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "На выходных кстати сделал небольшой \nрисерч (https://x.com/darkolorin/status/2126808005295673374?a=WMwt_gsqEDrEbVagfdg&s=46)\n. Я много играл, играю в разные онлайн игры и смотрю стримы. Решил взять стрим одного стримера и нарезать на кадры. Задача простая для модели: определи оптимальный ход. Все игры выигрышные то есть первое место занял стример. Интересно было узнать смогут ли модели принимать «условно выигрышные решения». Ну не особо найс пики оказались. \nПодробнее в тви. Накиньте лайк - поддержите недорисерчера \n🥳",
       "images": [
-        "https://cdn4.telesco.pe/file/Eu_qjOlIttacfd2qCtMnVgoVcZjtgwFwpyFAMCpoHt8pbQ8l_G7tH-XilHplhfyv9oHhe7eNAKPqZ2BlfNRCGdyEPURfUa9OLEzSrvlbn8jGYjlCMFmcZfUZsx9_zspbZEysp5ORuAzdCo5jEi2dqTUhMY9VVekGNB_Sc-11wR5zOnjT4lwmorEraxR14TfvEb5bL2xKlQZ_sbb3Yh2mT80tyhN_xGi4P1XandcbiNwH05GC-8nolsnJTp6slXkikUbyrQ2T-5Ew0mgJdDY3VXvjDriNawnYWPs9oANLqu7N8X9o1r5LdjJts4qQhC9xAVvR2MG67cel-8_Ooo929g.jpg",
-        "https://cdn4.telesco.pe/file/VjtTMjv2S6d5sV0hF41O5onDBTdGJ_tfnlt8aAgXJtZQab4kWiEV-VrK2px9xR30n5R0kIWEj-tTj4T4XJSasUnFRmZ6s7AuakgosKbdYiIJrp2t17_3ep_vy-hRjpFHsTq4Sb7AbDtlGxbEBKFNHlFLkmSk8U1-1r1rvnzxi4VGL5Cyscv5x9_izTSqMrfE26ma62PLu0puaCE9AsuGARl7hvUaEeGSrmgyQoW_iRqspbAaBVvLo-O1bzTEQNRP6nETqHGJitfEnS_bpjs2N17tAlVh4anSSJMnhn4Qy1Ig7G8etU1xMIridkr0choQWNCffdoQ8tvMOykzKZZOpQ.jpg",
-        "https://cdn4.telesco.pe/file/PQ6yOb40ksRDjInn7x9BriZC205tPhHPIbwmRvREgyV1gJcYif93jO8UzoyxcXAWYKoGyPgczZorsvHxUHnbYpibMLIbpibTUFM5MEk39ICDbM7LdnBtTlrqZVOxq2aBb8_8tVMziRXx7X__CJ2KCnLuCnAviPheknGMYkCFvPSpJtAc0mf05ivbeJwWUOUg6cU8T1Erxck96knZmGgex1dVelEqFJiBpsH590XVJUNJhwA552MoqAgN0sz80tVyNI5KA00xgEMx2WzeQ0j9A3rpuLiLM1F50dvaC3urPGERhOHLKd-0hPJ_PfE7-H-91qzIHU4ePekcYfpYzqtAlw.jpg",
-        "https://cdn4.telesco.pe/file/CWF5hk3Lw69i-uheKrFDDUnMqJXi-Zpb1fcF_GP-_xsiF5GzLrDbqshR1pRj2wkn_lzIfJHmZqseFCtLskfIzwFXRlrIHdFM69idKAzzObznFau30Dn5CgnSpt7mmpLvUz3A1_BV8KNUFGM0Laj_dVt1m4GUQHn1Lrrw4qaVBUwvvKOzWBOYHkpviS2vzk5mLR80khHo82DhJ2rkdzfJT9dLoKclfVFzV1NgTXFPU7Sjezm_KtGOnAthLklvXX5xghyC-7jfgJe1H3Mntyk9oZGQzbQeMJ5KaWqgAaK4oDPMCYKUH-coC9riTwkgeYU8hix9zUrXABIXm7Kx8HvNmA.jpg"
+        "https://cdn4.telesco.pe/file/WdzvpB-gKVFLywU7zRqz9wusMmBlQ8227YD3icl0ElurZVuQAvgIiBn8lfnezs31yyOzfmWot4FWZZX2nCFMZLq3UxQu6ZcfAdE4t1OPjXXaWSDcpO020t9nU5nsObljYIqCcuULULwlqDKNNbZr0Mptns9Mona73dWMhN3wolpikwQMW93bxR86DWSROQp5CNPuYBI2yV8nHFAWQXSsrxTrFs6G5kuZvTRQCoLymjfW6zNGCnxys7VGGQqLEwKl-H0e830xWY6JlgN1_WTPuZH1XH29jLXrPde8taJNKJH3FzmAmN_MPGpDGLTt0N4dyicBDUp_zbIPYkiqd_d92Q.jpg",
+        "https://cdn4.telesco.pe/file/HPQflz2FHKkHDeUEG0j-XQKrLJTSyq38jAAU3ru9s5WmvlDnAJF-X1rzJQ4Osqw-U6L4hvFcO89eTOZVQ0MS3NAftm8YuXDdCXoJHNY4cWAdv5Oi4LW_dN__CfLMaUi2d09sJEhTJ44zfh4Li9vqXvhEkkHKIktqYDvNw5_7GXrIedBEkSNSNqu4XLjnLXsNmZwe_V0KwMfcFtiUTCLEYLVUaJZLj0KLiBxe3aaPRYhtK6NuWoi1wyGiKIgxmhcR0wG9axCpgkoEfsoxMqe8_cXTduYr5qqu2m-280fB3w1tMbO-4HfBd2PAkRpeEHQ4CBnBdyPselsyHSq6Pgxxfw.jpg",
+        "https://cdn4.telesco.pe/file/ruwLI-INbrosX8jv0aMi82zXIHRwsy4bz2STzZ3L8cwNN8B7DVsovIDPg4HvQS1jNshU_vU1a0ORNRRPiCg03Dpj9Ki1TjQDgPG2Gy1IbpupT4uVAW9v2hU8NlmQ529j17b_dVnG2LLPgQY0bu7vkLpP8QVLr7l5JyRblLMAWvhNjfBOrZl7RIiKloqv_ChmG7lJZ8fm9V0bW_VLEAzc7i4jfmirEvGW7PlmdMuT-y1WwrPAzitzdC9Hnrs3CxcfO5gRAl4HIIMZDj3LNAu6Qabucpdlz1Ad4jAVRt8uL0HD5q44r8ItA6AoUjW976enHr05-2DPBHbkAXUx1NT1GQ.jpg",
+        "https://cdn4.telesco.pe/file/nxHpGoqrWeCOpjrTNgqMjs5dC8K8jeE6Hmv0Wl02uYALhVMXPERARRsUgEeJMmVAobHPNm-lTDbyfH5Dmx5c-PoVAB8whBNRliRJcEaA2c9KcGsXlHGExjx699g1qTMU_p1pHA-6mFbJ38nhA5dO7Y4Bul-OaI9dYX5ZzCAk2uwYoUWPvkLR2YQJJSNYYBbMDe0OMKOHq-rGIqOVrxKD6oAQHx7tyz78H4WAUhD5exaboe_yWGAouw4_-2NnmK8fnxWCx8Lktc8Va0GYBcJVJeZSJa9OhXieZobcwHZvJF5P3e0Z4xxA04TiZVFpNMaf3D78H_flzVZJYbxUXRstwQ.jpg"
       ],
       "title_en": "",
       "text_en": "By the way, over the weekend I did a little research (https://x.com/darkolorin/status/2126808005295673374?a=WMwt_gsqEDrEbVagfdg&s=46). I’ve played a lot, I play different online games and watch streams. I decided to take one streamer’s stream and slice it into frames. The task is simple for the model: pick the optimal move. All the games are winning, meaning the streamer took first place. I was curious whether models can make “conditionally winning decisions.” Well yeah, not particularly nice picks, as it turned out.\n\nMore details on twi. Drop a like — support the under-researcher\n🥳",
@@ -117,7 +129,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Ok (https://x.com/__alpoge__/status/2124997824802607447?a=SCmHHhkm-7QMRNuFI3k&s=46)\n by человек который доказал гипотезу Римана",
       "images": [
-        "https://cdn4.telesco.pe/file/lxJAxcHmhjCZbbBs0qltfHf4EmbOXbuWuj3mu4s4GeEYxxlDtn4f0IcWCWn3XFjzXNYs7GER_XEeMUrdGWSOyF5PBtXtJ5DZtl4rXRWh_PVIiKJnX3IkBOR0uIMlJ7QEUmu-uVvbyA6ipwbRxb93wZYoC6O2OBziM4QhqEBlU-wx_2z8anfqRD-AbMLXpYKc3dySxFAV40HuwGEzh8LUHVM_19WICNPx9jLXHrpyFCjDAPbUkKY5b93xy_i9xi2wAu_RpossXsaluaALyyxq1GhytftdrgDY8LIG1qulyd5MdrCE6c54dkACJiOhLeYAMVOhICidZrkmx3BVMQ0Nmw.jpg"
+        "https://cdn4.telesco.pe/file/XbWNA4hTM-cJT8UnF03pFv8iQQJ6kx0qeaP5kEkXMvElTOwDFouIDYWezJbwEeMusEmFA8d60togca76lYmVBXFZi6C8SszABYBU23GtKzGuYEOAXw6bvNBovnb5RYf_1VFfIa-ZYFDglmnqEtJ-CL4ji88oHisw61iU8QS5oh5SdGp0rip4S8M3BD1PUwvgmd2qeODpraVQ7eIa9bUzu6llxXLGTpscem34RWwXd3yyYjH5tiWeVit2SBBFmBmiby48wQf_alALn8tw6sLE429LJbioeMqIgySS6v39U_24x1KNvglEH5wkN9Gm5BnmmEF--sepOyt6-USowbDLxw.jpg"
       ],
       "title_en": "",
       "text_en": "Ok (https://x.com/__alpoge__/status/2124997824802607447?a=SCmHHhkm-7QMRNuFI3k&s=46)\n by the guy who proved the Riemann hypothesis",
@@ -192,7 +204,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Еще забавный \nэвал (https://goodhartlabs.com/honeybench)\n. Как часто модели читерят, чтобы выполнить задачу даже когда требования и результат четко определены(чем ниже столбик тем лучше). Ну лидерство тут понятно за кем.",
       "images": [
-        "https://cdn4.telesco.pe/file/YcqntdES7SJoid71ER4n7pBz5yUdm4qP4Tyfu6qj_7kWz9ZkncIezlK8pRkWdXErGpgcPy8R9NFwjnETUGUPhr9DAEIHVimScdb13MQ584eQAvv9YwRK6cyntpaFLggXuE9tJVn22uyWBM4LYksG0ery4H6_a9KBuZSccixfWpFcC4TRJnJxRBkXGnZbhBvcYKmcdZfqJQntoa0XwQghmZQMLcPzowPDF6KB4SxghjrGR3dMAWY_0A0k8LDmpm17yL3h9xpbr05BacKn50RmTQjx9PugDc1vQ8sP7rMF5ZR95A_3w4wxBmNyvV7Pyw-4ZcJAwDgTgityKpW3lkxFGg.jpg"
+        "https://cdn4.telesco.pe/file/S3rgU3ckV2SaWAEE9NPUNzuAkKkBPaX91u3NkPCblAj6Ho2d6yQ0zQFktovdI7r_Rv3bxkhUYQyeiFUzGtZY8Zd6JTI-Nt7qMYsQr-vwIYm1oA07tu3jvD4XVdkYSMoiXnm6qY0QUiJeBuVSpkfjaaII0d98V8vH29E5pRpMwzz4QW7YbIfea9HLVW1OqL1VPhh1iXKIQs1kgv4taLcbowKG967bx_8-6yWzGxLOZxyqTlds24aRRIOBCw-xctVyyl4sfP_9b1XGoz0jIWVYfrlE4tQDsS8TVCkBbBJRxdmD5MHn5Gg9NINz8zKTHxR62wv2DjDhDKCS9Xcc9yXNQA.jpg"
       ],
       "title_en": "",
       "text_en": "Another funny eval (https://goodhartlabs.com/honeybench). How often models cheat to get the task done even when the requirements and the result are clearly defined (the lower the bar the better). And yeah, it’s pretty obvious who’s leading here.",
@@ -218,7 +230,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "A wall? Или плато так сказать. Грубо говоря за каждый потраченный на модель ярд баксов все меньше прогресса. Ну и получается скоро начнется процесс конвергенции, но для других игроков он будет стоить очень дорого. Ну пока что дешевле тренить не стало.",
       "images": [
-        "https://cdn4.telesco.pe/file/qScI93ygzoBUImi3Mw3QIUkCAnuj5t8UHssxpOoSFSu1eFZcrnMGr26Mbd5PZzcR7tqbZF9cq5J69N4ieZFgbUf8dg2malpiVoW3xZcOrIgvOFBmydpyTFstret1NKPvbx5XtPJpbtoe6NMVQBE0V7qrfeCUNyBFWy-4b8sqsiOdNwrigrA8r3tP6Ndo8O4O-xbfMdIFFBITKg5xJEkQYmOl5G5gW5nS-hpc3yJknxxWLX2BsTgs7NqO6lctAjxwmJlRg89VPDok0G5iotAIXwq4IKd1fIaffepk8UqvRh8ya6PlPGYWaS_7TFXA7DyfQHLrD6uhCgTWNnaIs5WZCA.jpg"
+        "https://cdn4.telesco.pe/file/RqsAfXBS1T7uvOZvENMc1Bbu7uImrYoUreJCSvAo5KTXbfrDDhIuRKjIpd4FPpiFG9FS3ZhEEUD9JrIRrYM6r8VzlHLLUj4s8ltp2m8zJzVnTgtUG61S4cstUq7pvLO_8AYbJBtIdJGjG6cxmTyDJmmJWvoCSXOllRIqnjnJsRcKIxJbg5qqUS6lNugN1FKGaPHD3gp9lQqKIxB9l3sXlAkDOLO1mmxhHXnjjap4jCxLN7_eej-Re85pIPfG9iWFxfCrOGNVKdodBffR1ECOfn5lpe1Jh-w9NbrLx6u6GX5s1husuMqzuG_TBhZ3j9iHdKzvvO438zBLAyW6dYpzdg.jpg"
       ],
       "title_en": "",
       "text_en": "A wall? Or a plateau, so to speak. Roughly speaking, for every extra yard of bucks spent on the model you get less and less progress. And so it turns out the convergence process is gonna start soon, but for the other players it’s gonna cost a hell of a lot. Well so far it hasn’t gotten any cheaper to train.",
@@ -232,7 +244,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Все (https://x.com/loresjpg/status/2118880329490637049?a=xZfXUzMnLP55I2lmVF8&s=46)\n, что нужно знать о бенчах и китайских моделях. Господа переименовали файлики в lower case и поменяли пару инструкций не меняя суть задачи.",
       "images": [
-        "https://cdn4.telesco.pe/file/GK9p_u9H-nHIyUje0c3GHPATaZNXuLOMdhL0Gjp7sAuBjVclxSZT9ELY6KEfXn_nC8nW-ajSbklvhOfKvI0iqwaimr8LMgR7QV3YSwNOWcAZ-PSaD85g5LHm2tqq3DJY4q2YoicvSvCEaFjoyf9EEsvSUdKQi47H5t0-3Lb2OMtPFRPaCeynK-FwLf_8g2jRB7Ufcqg-uIG1rC6H81tHBypk58KevX8UgZmAZpFpjOFm4g6rU3guyi-XWvrNNvXcyXqSugOal7yf4iHfMPkDLN1rO2Y14Ql_qziQFSdgMxWdMrLNOcSE0-_DqswIV5nSJRK-7yJcMRZFgqbylvXghA.jpg"
+        "https://cdn4.telesco.pe/file/ejS-u20DrHgWIUqQPVmKiQtYzqExdyLSVDVJoyuplAxsmJ4JyIw2gVIgHxgoIqKlGvLJGe0bjBxY87naivSpX1zo1AuTkzE7bEBbjfeGY5LfrQ5zkHr1yXsLNmDLUsdVqVmAURwNoyq6eDAYGXXQOZxafRdKyMYHa-NuGWflGWAViOWVGpbzOvnQb4fjUhQK8ATYrTy-lC1dIto-93xEXHhiEWLx4PBD4vwZSClCC6lBiZZzwJEymmGSL7Sturrs2pfm6RWjTzrzeeYMx2VZrQn0trP_SXGxZ2s73zD9LNJ1VrgtzlUI8OI4afY0-pd6c3-qHoGChEcm2ltNgo3Hbw.jpg"
       ],
       "title_en": "",
       "text_en": "Everything (https://x.com/loresjpg/status/2118880329490637049?a=xZfXUzMnLP55I2lmVF8&s=46)\nyou need to know about benches and Chinese models. The gentlemen renamed the little files to lower case and changed a couple of instructions without changing the essence of the task.",
