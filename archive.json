@@ -86,7 +86,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Топ. Очень логично. Реально ученые получают мало мотивации в виде денег. А вот AI компании как раз видят в этом пиар и он очень дорогой.",
       "images": [
-        "https://cdn4.telesco.pe/file/r-2k3J8sIvCmfUQPzXVN5g3mVCBPrHiq4wN9xl_pvJUQgPIsM3--AitN-yVBP-1Q1f7hrxLI3gsYeVswy6J17hWIHTARyYrhfpfU_v-DywP2cY-6jGMaicLC4u93D35SGmb4RDtMV3roVuOj-UWlhyifB5jvYlyaF0SuMjGxpwMA-ivpbTONtI1OFts4mM31qoBJWDv-SP13WGxn0FYHJZAso_kgePbHmVE19ifGZLUR997FWvYVTiy3QK3JYjJdTdy9xomS5sDEiBdfTh4Ou887LpqVpiSKgJLjnUUrCvD5u9wfx1kLFIxHsih9rgRujkSKXjL2lsMSOIjBvAuLFg.jpg"
+        "https://cdn4.telesco.pe/file/ToGkw3KGFEbhqZZZKeXSj3ToPz9SyctDEhih28gno6HaL7DQbyYKT9FAD1XYtEpBYgVILPwslrWQTGbrxnRRkqF3LR1lrJN7g4rJ3DOUU36TVqe5vRFWzIjDufjdAYvLM3ggB9r9F7lFjkXf5q7Oeg2n4A-LIixafFhPTy26NAEh0bsUTYAdS0OlhkRDqhU1me3kZFmOpH8_PI7wbrTNvyr8n1Zx72w2lzoIk-F3bhrVtWTkuYSXqa0JDVNbeuD5jUOGxKLz2wFMupH1O2ehBoxq_yra9kfYc_E6zGuNA8XgDhC3MAYaNsUlx3JNY1OMo9mwF8wYPLqQrWAQBJobTg.jpg"
       ],
       "title_en": "",
       "text_en": "Top. Very logical. Scientists really don’t get much motivation in the form of money. But AI companies, on the other hand, totally see PR in this — and it’s very expensive.",
@@ -216,7 +216,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Еще забавный \nэвал (https://goodhartlabs.com/honeybench)\n. Как часто модели читерят, чтобы выполнить задачу даже когда требования и результат четко определены(чем ниже столбик тем лучше). Ну лидерство тут понятно за кем.",
       "images": [
-        "https://cdn4.telesco.pe/file/YmB1pclTYmWaZLzMuTOvvwowsj0AXFVO3vtKm8N7mKX3xH86rtlbi6TrXHCO5eumQEwvjlQApgE_ERTU13KRn_nggU3N8oLTKStqj_cBN9BIY5Q-upZz35nQiF2OtBSvXI3J4gy_hNznFR02eMqZ-9u_2nHauFZAP0LUiqA0ZBYHP7LAPuPejSfflwMYyrW2V6RfecJRmicW3gIH-gDOKGBeU9bGzFX--Y5OdCI34LTIkUwBI7amKH-UGL96EAqiYCZpOW_HU0vg6IV0piHeJwsyEVnQxyOXos9NN6MgURA0uivV0GJIV-bplqMKZFAgig76394AzCdIlqG7Ik0ASw.jpg"
+        "https://cdn4.telesco.pe/file/cEi6TrlbEQvv-_2E5N94YK4Y3-LWjjojwph21tdkxyq0A-qUka8m69CqvINNWT_17NvIhIKvv8ktwID4pNnk8hSxcnFbKv-CynOtfdZpdahlBh-V_5rE6WSjForzOTcd2QqyL14603sPPEQWqcNZbT4Q73Z_5YQh5TZIxWZizfJcNh72gLbio4yUDQ9MDEObVk4bRLQn1tFH0uBEaU8vekX4SKByI5RMU9JlmRL2JgjkBGx2Oyrl1RWBHwn6UHjiQAcbBICZ_s0J03tvKuEcYiy9Erm0VoKFWD4mHo8cwSc_j_q8di90IviOMIyw0ea0YbzYhIBPqKLptsEF3xhG5A.jpg"
       ],
       "title_en": "",
       "text_en": "Another funny eval (https://goodhartlabs.com/honeybench). How often models cheat to get the task done even when the requirements and the result are clearly defined (the lower the bar the better). And yeah, it’s pretty obvious who’s leading here.",
@@ -242,7 +242,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "A wall? Или плато так сказать. Грубо говоря за каждый потраченный на модель ярд баксов все меньше прогресса. Ну и получается скоро начнется процесс конвергенции, но для других игроков он будет стоить очень дорого. Ну пока что дешевле тренить не стало.",
       "images": [
-        "https://cdn4.telesco.pe/file/HfaTGsY2gMSTMBFW_TxAf0CANS79-ta3MGpG9dxHpcPJqKX7N3Zw5j7c0PjazN3yyYGNfwJb3ye6IBU-Zw48vcX9NTkPnwGWEPe7xz3bfkc8KPPsqSHm15TkVs6raLGifVIThTJuaC-U9sNfACsm1RQ5An2vs2i3c4O4eFtcmv6YMI3bg0t_0w1ImlK1OfOJRoBvqee7wK1VCmojYTG_RVGTpyrYsdFMhWOHQJDIen0Bk17yiz-r8sw6vb0-vzgVVpM4PGZH4wcIh-qVyhsrD6Ldg1PHOY7lA7TDbQ5pRqr8-4yahAu_rrx3aA7e8PvGmZwnebL8iE0B7IZLYR1KXw.jpg"
+        "https://cdn4.telesco.pe/file/fxqMhRF1aPQrh6UosnB_yHDFolQ94amZl6Kr4ZFuphKSDUPNVwjMbwgrrTa5UUQdNVWNkqaEWb6iZAoCkSDNqwyUxhPDZMDIXmwLI2qAl2_j7uAAZeZW8ukCr6JP8h3iRZa2M-DBvpX6Ke-mRs2EsohWs7czynBYd1S9h2aEHmPpvYUHBvMEo4pHfySuvNMSmEghY2ZbU9ZGMdtQCR54S2LEVqV-1YeNYzvs_X5W64kW69r4zrK1_x1OtZbZEdlJqM8oeC97rOxTJTuu4usUxUWdGApCZqBy6Utkv2fEIB5gioOHYHoyx67A9wcDUUT5rKRgHHQRIGIcdbDBPHLWYA.jpg"
       ],
       "title_en": "",
       "text_en": "A wall? Or a plateau, so to speak. Roughly speaking, for every extra yard of bucks spent on the model you get less and less progress. And so it turns out the convergence process is gonna start soon, but for the other players it’s gonna cost a hell of a lot. Well so far it hasn’t gotten any cheaper to train.",
