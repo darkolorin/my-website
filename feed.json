@@ -1,8 +1,20 @@
 {
-  "generated_at_utc": "2026-12-16T21:04:53Z",
+  "generated_at_utc": "2026-12-17T05:53:01Z",
   "source": "https://t.me/chillhousetech",
   "channel": "chillhousetech",
   "posts": [
+    {
+      "id": 1377,
+      "url": "https://t.me/chillhousetech/1377",
+      "date_utc": "2026-12-16T23:13:36+00:00",
+      "hash": "0b71bb751852d022022f399d928e5e0c3bf274818c599beb84d103e8fc7efb90",
+      "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
+      "text_ru": "Давно не было каких-то постов, чтобы подгорело. Настало время. Поговорим про leadership. Или какого хрена у одних компаний получается, а других нет. Хотя и денег достаточно, и вроде все есть. Имена подставите тут сами. \nЗаметили, что иногда ситуация такая что вроде у компании есть все, а ничего не получается. Хочешь сделать свою модель, деньги вроде на балансе, даже данные достать с горем пополам можно, даже compute найдешь. А все равно выходит херня. \nИ из этой же компании обычно самые странные интервью или их нет. Слушаешь там топ менеджера, а он несет чушь. Ну то есть прям конкретно ошибается. \nТак вот одно из самых сложных это уметь говорить про то, что толком не понимаешь не допуская грубых фактических ошибок. Такой метанавык. Вот у многих он отсутствует. А у других прям на лицо. Марк, Сундар, Тим и прочие пацаны не понимания че к чему в аи в буквальном смысле могли достаточно грамотно говорить не допуская идиотизм. Потому что это очень важно. Если ты в теме и видишь куда все движется твоя задача продать вижн, понимание. Ибо к таким идут самые сильные люди. Но они никогда не пойдут за теми, кто в паблике регулярно говорит откровенную чушь. \nОчень редкий навык. Конечно это необходимо, но недостаточно для привлечения талантов.",
+      "images": [],
+      "title_en": "",
+      "text_en": "Haven’t had any posts in a while that make you burn. Time for it. Let’s talk about leadership. Or why the hell some companies pull it off and others don’t. Even though they’ve got enough money, and вроде everything’s there. You can plug in the names yourself here.\n\nEver notice how sometimes the situation is like: the company seems to have everything, yet nothing works. You want to build your own model, money вроде sitting on the balance sheet, you can even scrape the data together with a lot of pain, you can even find compute. And it still turns into some shit.\n\nAnd from that same company you usually get the weirdest interviews, or none at all. You listen to some top manager there and he’s talking nonsense. Like, not “opinions I disagree with” — he’s just flat-out wrong.\n\nSo yeah, one of the hardest things is being able to talk about something you don’t really understand without making gross factual errors. A kind of meta-skill. A lot of people don’t have it. Others — it’s obvious as hell. Mark, Sundar, Tim and the other guys, not understanding what’s what in AI in the literal sense, could still talk about it pretty competently without slipping into idiocy. Because it’s insanely important. If you’re in the topic and you see where everything’s going, your job is to sell the vision, the understanding. Because that’s who the strongest people go to. But they’ll never go after people who, in public, regularly say outright nonsense.\n\nA very rare skill. Of course you need it, but it’s not enough to attract talent.",
+      "content_kind": "text"
+    },
     {
       "id": 1375,
       "url": "https://t.me/chillhousetech/1375",
@@ -312,18 +324,6 @@
       "images": [],
       "title_en": "",
       "text_en": "A lot of stuff has piled up that I’d like to write about. There’s s1 Anthropic in there, and various other lending crises of the compute business. But I’ll start, I guess, with math.  \nNote: I’m not a scientist and even less a mathematician. But I spent half my life in math and was pretty deeply into it, I even used to go to the Steklov Institute at the Russian Academy of Sciences. Well, those who know, will get it.  \n\nSo. OpenAI dropped a seriously strong result last week. This isn’t some little trifles. This is something on the order of a Fields Medal (the Nobel analogue but for math). Very cool stuff. Sure, it still has to go through review. But still.  \n\nSo I think a very important time has come in mathematical disciplines. Moving in certain domains has become easy, and what’s left is to understand where to move. I think a big chunk of math was so far removed from the applied part that it developed as theory with no clear angle on how to use it. I think in places like that AI will help like hell. The scientist just needs to set the vector and it’ll find it, connect it, and prove it. Proof for the sake of proofs will start to vanish, and that was a huge layer of math.  \n\nBut I think the real juice isn’t in those areas. It’s in that very theoretical physics, or in areas at the junction of several sciences or directions. The most interesting thing is where AI will find something a human, due to the sheer size of the field, simply couldn’t pick out and line up. How much new stuff you can learn. And here, without “human in the loop,” I think there’s still no getting around it for now. It still doesn’t really go, building new concepts without being pointed. But it does brute force like a master.  \n\nSo it’ll become more interesting to go into science. And all sorts of purely-theoretical, three-level nudges will disappear. Because it’ll be way more important to be able to connect it to experiment and reality.  \n\nBut time will tell.\n\nLinks:\nhttps://openai.com/index/building-scientific-understanding-with-academic-communities/",
-      "content_kind": "text"
-    },
-    {
-      "id": 1346,
-      "url": "https://t.me/chillhousetech/1346",
-      "date_utc": "2026-10-29T23:13:46+00:00",
-      "hash": "6232c0f514aa23e5c232fba1599ac17a73aad2ea3d4633637885ac1cb9fa1c6a",
-      "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
-      "text_ru": "Дорогие читатели, мы активно собираем кейсы для RL для computer use, для локальной модели и чтобы быстро работало и буду очень благодарен если вы уделите минутку и надиктуете свои. Мы хотим для начала сосредоточиться именно на использовании тех приложений и возможностей, которые уже есть на вашем компьютере (встроены в ОС по сути). Самый активный/классный кейс и его автор получит от нас 1к USD на любую нейронку в виде кредитов. Посчитаем через пару недель думаю. \nДиктовать можно как на русском так и на англ, перевод встроен. Голосовалка тоже есть \n🙂\n \nПошарьте друзьям и знакомым. Спасибо!\nЛинка (https://intents.trymirai.com/?utm_source=chillhouse&utm_medium=post&utm_campaign=tg_my)",
-      "images": [],
-      "title_en": "",
-      "text_en": "\"\"\"\nDear readers, we’re actively collecting use cases for RL for computer use, for a local model, and so it runs fast, and I’d be super grateful if you take a minute and dictate yours. For starters we want to focus specifically on using the apps and capabilities that are already on your computer (basically built into the OS). The most active/coolest use case and its author will get 1k USD from us for any neural net as credits. We’ll count it in a couple weeks, I think.  \nYou can dictate in either Russian or English, translation is built in. There’s a voting thing too  \n🙂\n \nShare it with friends and acquaintances. Thanks!\nLink\n\"\"\"\n\nLinks:\nhttps://intents.trymirai.com/?utm_source=chillhouse&utm_medium=post&utm_campaign=tg_my",
       "content_kind": "text"
     }
   ]
