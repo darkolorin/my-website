@@ -3,6 +3,20 @@
   "source": "https://t.me/chillhousetech",
   "posts": [
     {
+      "id": 1379,
+      "url": "https://t.me/chillhousetech/1379",
+      "date_utc": "2026-12-21T15:00:28+00:00",
+      "hash": "812b862f390d5e11d2cc2593b660e323b86254e60d429b92fafa3aedc30ff8cc",
+      "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
+      "text_ru": "Anthropic решил побанить нам всем рисерч с помощью их моделей. А вот OpenAI видимо решили раздавать доступ руками. Интересно. \nЕще интересно что в новой закрытой модели от OpenAI в системной карточке написано про RSI. \nДобро пожаловать в новый мир так сказать.",
+      "images": [
+        "https://cdn4.telesco.pe/file/LdD9r7NhR3m-1BNyK69Glfg537v5ElA4j3F3fjLyHmOeaoIoCOY91Io-4hYrgBvYfivAB4Zs7VMuUtIQgEst4KUMtl6-TMIT6sZ9HMUHaoE65Cpn91ZZLIcXR-JBmNl90EpcbLSAktlA0mrr6kiTo0cuxfftwLBD2lBqZAHnBSqE0MOYmbfJ0jjyH92l0aGpRif_kJt7UYlmjNgcIYjmdBj6PraRPuT4f8ZVW1eOg54jh4TWf_vF1_q7TTM5tI-KCAk6Z3ma2i8_n9sSH1rUmErxtlTqaJ5qtv0h1dWgzp-ZNRUrKNGIiz-f0BDpcpKHgGXJdIHEP8h1cLxm4tm_yQ.jpg"
+      ],
+      "title_en": "",
+      "text_en": "Anthropic decided to just ban research for all of us using their models. And OpenAI, apparently, decided to hand out access manually. Interesting.  \nAlso interesting that in the new closed model from OpenAI, the system card mentions RSI.  \nWelcome to the new world, so to speak.",
+      "content_kind": "photo"
+    },
+    {
       "id": 1378,
       "url": "https://t.me/chillhousetech/1378",
       "date_utc": "2026-12-17T13:52:38+00:00",
@@ -34,8 +48,8 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Из серии «аи нэйтив компания, агенты будут делать все». Anthropic запостил занятный \nотчет (https://www.anthropic.com/institute/scaling-agents)\n. \nЧто зацепило:\n- ну во-первых кажется речь в основном про research команды. Так как большинство примеров про науку, исследования и открытые вопросы/проблемы. В целом это совпадает с тем что у нас внутри. Агенты отлично усиливают там где нужен был направленный штурм/перебор идей, вариантов, комбинаций. \n- агентов работает 43к, сотрудников 5300 (выросли господа, в опенаи видимо 10к где-то)\n- агенты скейлятся знатно и быстро. Ну еще бы с такими ресурсами то на compute. \nРекомендую всем почитать. Думаю нас что-то такое везде ждет. \nЗабавные графики кста.",
       "images": [
-        "https://cdn4.telesco.pe/file/pslQpGaNDCH-JNhNl3U8hNPlRoRQ_d_aocUmAxkS_hpgqVxFGh1TYREPWMzjQgOZpfqpzTExdSHC5RL7AyCmgGrrfUL39fg9TACLHCQw33n7YMoeytw2sRo1-pxm3Km6R6YFPNTmnlDJk7I3dDFu3sSpQD6pxC6frw2zLHSkFsEYLRX2Cia4BYzlYAfNQM9tgOp5coRDMZ-iR7erQ7fB27JyOKsTpeSu_vvoRY02429UFXXAyjiw8zarOKzu0EpcR52MQwjzTHZ-km3AZqMiRPoDkoq3Fi0mvytEZiM-u-pMso1USufG5WwhFOaWyntEBhUV5yMQMDunWzo0jr9-kA.jpg",
-        "https://cdn4.telesco.pe/file/bwiH8W5uy0zVVH1wWaua-xzN7eDfESrH5EOGftkOk1sD-RSslhwzn9hi8zXdvFJ47HiMtZ35bzv2ddtvQCLfuDPEDWIGzNRxDfptXk9Za_KjM3M3skeAyEEOX_GDwYPcTM2a1RPsH4AcLCrGMkWkwdwkF_sN4bWYdmFpV7PSi1xBXHlbb-F4AfDxjQUymVbkPYLi9iOK5XOz55432sq0uu3YpD-W-GI803lf6E67vgcrkkm6j8JFzmyA3wkc8V_ziNqqXob2McdZqzZpbMDkF2PLrJPLFM5AEAHyeDWcfaZFs_-cGTT--nY_Shw2JPP_TT2-mSHH-Z9LWjaBF8i9dw.jpg"
+        "https://cdn4.telesco.pe/file/AvDC-hEMkbkLWpMzO6Kqc6ibjNZpDQeCDyGJoOozzQq6nfco63GkI-zMtnHnex-u7VN6-CGn1L3YQaykFhurxlSdmJFX7P1D4ljRFHN1Vs1VE7yTNYgSnlQJQj2eC8TM3kGx-qNvEgRlSJyUHw7VknFL8ufiBC5-YvBDCxPP1BnSkQtb3KRktbSUkm4ggV3FYIvwX0vjYyussGb2RQBDHANvpE2mPF3TOBc3vZX_eivlWxE_CJa_fSpcYRcEqXF38H3NZI4-1IxX7iJwus1TNLk1RW9hYUzUWH7IF2UJBuGa9l9oTGgzCyIM8yxJNJu7mHoOX-td7g91dZxoVxcEBg.jpg",
+        "https://cdn4.telesco.pe/file/mpSfnIkDo7cGJM7ihV0OZxCPB2q5FXtmeA76JNC4Ryg8AcnqUdBnN_762_jtt-4TI28EbE1LYX6a_FkheaLyW8SncIz2O_DG8GuNVkSxGfJWovR4RDUbmuouInz2PXd-1Ad6JbSRXhb5I-lYzROqqNgX2RD9kCDE4byZisgG7Q-wjQXD01FnBUNNPWyFYCMH6AyzuafYffrJwU8ArrHHQMLO-hmod3dDlw8PiXsFKaLkq-oPnRrYPriTBFjzIL_j6cAA_bGPK8x-itQJ1l7zzyM4BjpXj1a_JdW1Iv5XUqqibd3TNbsWsSiImZVvpqs2iBWyg5kRqBE0p3YwW1SZ4g.jpg"
       ],
       "title_en": "",
       "text_en": "From the “we’re an AI-native company, agents will do everything” series. Anthropic posted a curious report (https://www.anthropic.com/institute/scaling-agents)\n.\nWhat caught my eye:\n- well first off it seems this is mostly about research teams. Since most examples are about science, research, and open questions/problems. Overall this matches what we see internally. Agents amplify really well where you needed a directed brainstorm / brute-force sweep of ideas, options, combinations.\n- 43k agents, 5300 employees (the gentlemen have grown up; at OpenAI it’s apparently ~10k or so)\n- agents scale like crazy and fast. Well no shit with that kind of compute budget.\nRecommend everyone give it a read. I think something like this is waiting for us everywhere.\nFunny charts btw.",
@@ -125,7 +139,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Топ. Очень логично. Реально ученые получают мало мотивации в виде денег. А вот AI компании как раз видят в этом пиар и он очень дорогой.",
       "images": [
-        "https://cdn4.telesco.pe/file/Msd4Gk5QvHpMQtMDd2-4YiJhnXzfr-R0XUjTDCnRh0lUgVdQ53f7_o1sWa_VW4wdge10JxrEdTdBZ6rYx7Gx_ZclV5jgmBYM97RYHpwKAfJiqcHXMpOec9UQ88cL916ozBu2Y3oZ_ZuMhhq4tihO4omOb0BoOSK8--46mgwTlfl5MZV0UMqOvmD3AmTWq9H6igG_94JSp-0bp20Z6NYVqPQMjUkQEIaQd9HnrkI29jRmXKGWLbmhtEYco045Za60oq4veWPVFXy7-Wwh-WozAC_-9lIjschcALMATJWMVmRCDNQn1vRHgd9AD3t6LpkeIhg00Uns0HCSo_yoCqC_hQ.jpg"
+        "https://cdn4.telesco.pe/file/ROq68d1-ORlwhF2-LNTZBB0yuh1uEVh-_IwZ0JVX45u6YPLpRVfx71MbmsNJkaQvoST7Ao_7a5RGH9VgkEVEnr57wLeA5nrH4UUVw1Oq48waglYcmT1Mes4Tm9aqc2_CEbLQr4m8dr0YjW8QGEAvvJn_0oZZYSDujgklZH2rNGllozChvfSIK_L0PsvhARHI0YwKo5oRoG2ZrjiBv34goGbF2GhDa1aGr5RCvx5Fr_F97HaRGKXSMlauwLjAs1MubMEYOWlUqFwFy3q7YmOO_ygNbnZ339mo2D_aQeh0GncJZAHDUMJyCOgauBMSnyZsLbKuxA61PjqU1oCL3kT-Iw.jpg"
       ],
       "title_en": "",
       "text_en": "Top. Very logical. Scientists really don’t get much motivation in the form of money. But AI companies, on the other hand, totally see PR in this — and it’s very expensive.",
@@ -255,7 +269,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Еще забавный \nэвал (https://goodhartlabs.com/honeybench)\n. Как часто модели читерят, чтобы выполнить задачу даже когда требования и результат четко определены(чем ниже столбик тем лучше). Ну лидерство тут понятно за кем.",
       "images": [
-        "https://cdn4.telesco.pe/file/HWCzyYru3YLLvEZUTl4zIguJ49vtiaDX3V1jYYZkY4OSigUIfd4MVqgjYpWpjJP_YCJ2if9i53G2aC1K3ZaS65Ibq3XeVrhDasYbnGXP8w7NxpvdkgNEG4sX-rEFfWOY7jc_h9o4KvVd5HL-U497p7hVj9jVzkFFXO-JJgFXncf_5qCSe1XTFp_pizbhing-nRrs3aQFW7y0wxMUl9JHy8ygewKTut_MqHBCOaTWqraQSdHcKjozjdOypuYtljGnrK-XgDcQCx6GXfvkulbykjgAjmO06B9bpoUZBMxYJ1VjpSJX1bV5VO2h8_yuorKkY663nte3h8TDLjk12pTY_w.jpg"
+        "https://cdn4.telesco.pe/file/gVCjeZpxReAcmVX098i1qztFv7Ly7IqaM3U3MBm_Du1lCwkdDZ8h2SnNTJ40cprO2fAG64NxBuFc9e7yVUovHdYLkkj8NRYwEshIwSJ9skp3MxOnaO_CuFEGY7zhmidNax87ZjBzucJiLmipAwrJtUks7eYxMfTQaaY_kj2TPc5nnn__C2LP86bx85Wq9cpEo67HKAtEfa0zpU6J2w9WcpVFceeszcb8LFjRQgRmxHlVXhySGZZrAtnH4d0_b2sJAAtT5hSRrDPgDQ_xSVDR6q-JTQjH5L5kXy8LrmHPzXdolmEyab4KyKIMb-Gb_bJ6R0UFLlp5Bfr2V02rxAcHHw.jpg"
       ],
       "title_en": "",
       "text_en": "Another funny eval (https://goodhartlabs.com/honeybench). How often models cheat to get the task done even when the requirements and the result are clearly defined (the lower the bar the better). And yeah, it’s pretty obvious who’s leading here.",
@@ -281,7 +295,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "A wall? Или плато так сказать. Грубо говоря за каждый потраченный на модель ярд баксов все меньше прогресса. Ну и получается скоро начнется процесс конвергенции, но для других игроков он будет стоить очень дорого. Ну пока что дешевле тренить не стало.",
       "images": [
-        "https://cdn4.telesco.pe/file/CYSZzQ49JxUiwOylhRN63VkpmldMrTQx_YpirgIfKb96y2oqgpF0FvLe0fj3Jo4RecSS6YzRJ_zgVfjXx2_BNSRcpEDQsnxkmr5FhH1dZPl2d_uejD8EipqJWHols22eFwLdWRLlIwal3bNsaoXykcDQTlvunVEpO_rPQ0yToTY4YoxGpOszJyB_xYcKasduSfhGZItFVMirJakrVgaW-5QiXzilawOP4D7ZtUlffHXk9uguBjyYV7yEfya9H9nsIf6-utJnNhUuE4QeIEQ_7VTRdYPDjQTJfP5HuOB5ImrFgudhEMwN62hLGnsEywdwDlxypqmipJ2RTOncmwOlmA.jpg"
+        "https://cdn4.telesco.pe/file/pF0h5pZYpUPqOG2Si7SWaqOVjrvVMKF8d8nMijTDkHUWzi7lZz9VzPnJrhk887LfgOzHFESLzYb48QzJe4x9opo1AdA6ktz_9Z7el3zVi_iLkoz8E_ICYgjA51XdA04HVb6L-QAKAy1hXxKr9MMs9qm9iCcbXZCVrTa1u8KgQWuQbXCHgL94FzQJhnHwj147nT59791IIcxBjl2NNKgZVyQIdsYs1u3vpPZaninplDXIKUjy7wiUpvZEOuM_O9FJ1bzq0g2R-CTBWiBSuKjwGBCb2Gre0LQkowUfaKfKPAPJPxtF83QHKLMOGA39FUTiR3DuFIPUdBn2qIw-28nzMg.jpg"
       ],
       "title_en": "",
       "text_en": "A wall? Or a plateau, so to speak. Roughly speaking, for every extra yard of bucks spent on the model you get less and less progress. And so it turns out the convergence process is gonna start soon, but for the other players it’s gonna cost a hell of a lot. Well so far it hasn’t gotten any cheaper to train.",
@@ -295,7 +309,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Все (https://x.com/loresjpg/status/2118880329490637049?a=xZfXUzMnLP55I2lmVF8&s=46)\n, что нужно знать о бенчах и китайских моделях. Господа переименовали файлики в lower case и поменяли пару инструкций не меняя суть задачи.",
       "images": [
-        "https://cdn4.telesco.pe/file/GJ1MqpzXUWusqCv-RqY4UXzokcHByg-ifM2YIg75qsJA3NkBQpQYQeH92t0VjLmkc8okXvixgjEjE9akdipm8YSe6efvBHWF70ZCIhWkXeX1ZmZMVdUu_FeKqLnqoOBhYVwT-pAdh9e10mCFbhrsrzvsbkaaNd8zjRoVEy3HL4AKDOAF42SPlYZzCJfPEbSbaAvBdcMxlHIchUeYW6HUG5m3Bi5l3DPrUfAXyZXbrLnQG-K5OlIAVSwpBrm1Gsh-C39p1Nq_J1KV5w1RgrRrPHfMDB-hcEelImfwdTHbfqotaeADqYX-OZ7DArDGl0nwNUbIsXUNDZhjf2JP8rQsGw.jpg"
+        "https://cdn4.telesco.pe/file/iuEGj8_IQ4HUiyrWUuz9i3e5Fkyi6FVAKrvYjvUIfnQKppN__ZAxJqiLyK3suYmoqJU3tL2E9cexMW-21MO4kiu6UvbHpi8Md0m6yp5QovHuWZNB4-pfmMUBIcIbTDtlx0EoenXiPpTaQ2VdSlvmgSd-cLcsAhkMqgttWz7ALOClGGtrotMzEWczGiUmK6VXttNV1wYkUu4VjNAX2AMlVgd0VMLUoa0SQiOfyYAR2lrGeuychIwnlASpY9Qs0WyKXpGaO9aDzLfAL1bl47tqB8OI9EJHiMm5zET3SShFWOz73Dm-IIwhPvKh0CHg9h0IBSszy2jWBD0q7CdSNoUz2Q.jpg"
       ],
       "title_en": "",
       "text_en": "Everything (https://x.com/loresjpg/status/2118880329490637049?a=xZfXUzMnLP55I2lmVF8&s=46)\nyou need to know about benches and Chinese models. The gentlemen renamed the little files to lower case and changed a couple of instructions without changing the essence of the task.",
