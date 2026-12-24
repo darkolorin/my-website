@@ -1,8 +1,23 @@
 {
-  "generated_at_utc": "2026-12-24T13:53:48Z",
+  "generated_at_utc": "2026-12-24T22:55:43Z",
   "source": "https://t.me/chillhousetech",
   "channel": "chillhousetech",
   "posts": [
+    {
+      "id": 1384,
+      "url": "https://t.me/chillhousetech/1384",
+      "date_utc": "2026-12-24T20:27:13+00:00",
+      "hash": "a99b8d69cfd8643ca180e219f05176965933d80e0018152244a937fac1d52164",
+      "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
+      "text_ru": "Ну как же я ору. Реально церковь строят получается?",
+      "images": [
+        "https://cdn4.telesco.pe/file/ZpjESN1qwaAuy1-_pJePFPRouF2TEYKU3uQOPPtbH9MexkTjFziw1rCEBSivTKJxRt_VUoKPPWtbTc9V82U6SdlRTbZh63b9A5jWbAXdte08v7ro-uc35nqveYGTUAWlT6WwHYYS9hk47N6wR3HemcynXi4x6Gu7P-t5TONbMHR3X_ojExNUVgtOhSjKj5zxf45JMYHdplrxPomBdpYsii8Tlo4Dl7NqC5nc6UGkA463_Hfueiy5uw2x6RJBP0amagvm_3M6ep5Jm8ov4sVp_wfF1Wfui5uXUbCHJLmN0mF9Nk_AkoWgIp0cZLZy9ilkhnFeRLNIH_Gs_xvPBPm_eg.jpg",
+        "https://cdn4.telesco.pe/file/CFnOxzuZikEDereAt4R5wqLYv3Be4HMMjaNnLLy4pNfCi18ozz1MYAvKSr3NySFsbR0imKY75LU_FBHfHPqJghJ0SlEPzkfRJx9PSJcIO41qhtpdX8TVHDuOdB0nMCBgrrICybKbg_15YYPJTSYegfyjbw5g0J5xsHmmkQ8tRuAig41H8uELbwyxRFKMVbJt_XwNZxdkyqtdNm7GiD40kji0F4AYYUvZoKHW8ZSeTQPUf1EK95TItvgeaVoDef06Vy-rkSvje9Bu85TeQWvYtdnsahhxAjyMaqyokkjt3HL7GqrkOQvebD_UltdVcLJLyYJj60ZQmjqvG_d6QnXN3w.jpg"
+      ],
+      "title_en": "",
+      "text_en": "God, I’m dying. So they’re really building a church, turns out?",
+      "content_kind": "photo"
+    },
     {
       "id": 1383,
       "url": "https://t.me/chillhousetech/1383",
@@ -36,8 +51,8 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Что (https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)\n там у нас, чем не особо возможно пользоваться. Но надо потестить safeguards конечно.",
       "images": [
-        "https://cdn4.telesco.pe/file/JbrIwISB32W6X6_QRNihCEY25yI5Is_Hv4DR_DZNuSPVQxFyoUOa1nfv9c96FsYNVRKyWK5T8gRgC4GAcILXyTU_NigeCyEbmF4OBA01_7ep9LA4NXV97EVS1BE1m4aw6kTx8esflfgYsFbcJTfIK3OsoVATmb-27sDRCBr_jAGj3ZnFNsCJi8IwXJCKEt91jVCLc7brY4UQR0X4o2xivK4U-dPjjtH_SPoV4ql3A8mtF5JOapQr9ugYQEPcPMFfA7Jj5BdlMDIS-cWj1lBMLXHI1DDWLrfdopO1KA204DBI06iJqQWGzLZbYMFzkFKSewoY7fBRLI57AtYp9K8L1Q.jpg",
-        "https://cdn4.telesco.pe/file/Ulj5_WCVooHdRAn4ZVwYtQKNpr1v-MWzQF2bwZOsP2T2N4Jg2OVLyKmf6YBjjySVuRlLbXizRoICn1Gt8gzEwxdh1ZWb4oOwX5GltcZiQqhzdHh4NhyIFWA2i-5eXJ75Qb-gRR7n7qX-il3rUMqaNtTL4Ge34T2eUZAKGd1hAULo4AuuVThQp0JQTe2HsZ1kR2-zVmzoRjJzLucMB8_ymMIvGfR24LH_w_lHRTDyYfFEVSHejQ23jWY-f59e8gPSwnjxHkyYNPXkdl8ROJXCvkl7eF8Bmme2MPWKDU1gCf-Cj-w1nzMAnI604aKLUtfrX7KZ5yyyoymrzdla-a9XJg.jpg"
+        "https://cdn4.telesco.pe/file/YRfcjxYrFzN4r-l5i0fPuF1hsBU-hqOZxZbHI7PE4e_v8Kbx0snqBaIsF-sKSSsYIvyPdkwFGsJNyRUNhB9ZuMsLJ2HTnhaNwZOLVPqTFR6xwZ-H-J5pFsGKTM44M4z9BIsu9srHt4C4DRVHTebl5z0JOBIORMmk20YdctFZJBHSbl5hDI4iMuJM8Du2OI1zX-kmhicwzrGwcM2dooYrjrR8AwC2bbc9K3GWv56uAvs_DNClZzgmvoUQYWk0l9FjDSzD8ulSy9no_YQS8CiZeTNaNOahCFE2sXh8zJPmARHeHnraTPwLAWHXB-GkrgOAoZv3aEa_JdXA-eKCu6GDQw.jpg",
+        "https://cdn4.telesco.pe/file/gxggDxjEqDuPm_pzaEh8wXLO2YXPlPo5cmS6o-KREZnVYVuzcFOrf0mcL6a2uaNf13648KKv6dejv5Em820kM2wcVPwQjfE7kynJ3BrxFCvU-yr_V5z2lhTYNVAkS3jSmRlAFflrg7cgFRRBO0ofzCLuB_GSAQ9FzReXngtoT4sDo2QqiMH5O3f3En6QEbe8_EOPid1aIA0kQdIi9scnuMzBEF0FZo8E5USdzlobTAfoc2FSuna5qgGyoLTEp7O8ltcEuegOJJEwsMLKYsaM-0kk6mMSmPOaFakUtDI8LSEzeGvdM5UvSSeY2RZ08v769b20mT4Xm9CSp1XRLJOh5Q.jpg"
       ],
       "title_en": "",
       "text_en": "So what (https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) do we have there, what you can’t really use much anyway. But yeah, need to test the safeguards of course.",
@@ -51,7 +66,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Anthropic решил побанить нам всем рисерч с помощью их моделей. А вот OpenAI видимо решили раздавать доступ руками. Интересно. \nЕще интересно что в новой закрытой модели от OpenAI в системной карточке написано про RSI. \nДобро пожаловать в новый мир так сказать.",
       "images": [
-        "https://cdn4.telesco.pe/file/SG0aFrR5iXqgLGXEEkJ-tN_rZGuLg08-VV0ZX7-M1ICtkrogSjYnCawVPN_s6zpb9r9d3E4ihNlHmFkKipUXQWURvqFjXG2HwfxHYENnhih-AgEBPlB0K13fseTc28uRjjZycUg6CZm2Th_aaMm9RuamTZOF6kL6P0LFb5woWbF-2KCWHVwv65xdXY_v16YIskwoSp83-uL2BFihc5Jo5MRJ8Pw5QCQcPZCjNY_RcFiATGN3FAsQYwZjRUeU8wbOWFH32y0vbphijhjbvDKXU3f2sIEYhz2FMw8cLmPPdWhBqkRdUTUTFNT-4fAgD7FfDmERBDaKkALU2-NB0Bxz-g.jpg"
+        "https://cdn4.telesco.pe/file/bAtyeY1wk_PbDuFUaOB6V1CvSmVrxYTx50MnZ4al0ejsq2MLySy9HV32oXRnjDTYcutlQgzxfWFBbNnZostdzt7w1YEW7Sld4tzRQakjvSkVW3eQhIC92xhsMxJLcpjmH9ywqQR9x-wvas_mR67kX9y9AHjUnYsynPlCsn8fdOExML0JsWov6vgYE-k7tZqxT_WKmT857a-SNfvYrTIYahenu8p-DmYuBxEZRSWmvwSGBh2bTW_pKiBkkYeJtXPA-pYweL4jKQ0KESxFPrhrTe_4UaAv8fw1P4UxmjzLsiuTocFCZ2OmVC43L_kvOvknQ_6_tK7x3teEEgYrE3emDQ.jpg"
       ],
       "title_en": "",
       "text_en": "Anthropic decided to just ban research for all of us using their models. And OpenAI, apparently, decided to hand out access manually. Interesting.  \nAlso interesting that in the new closed model from OpenAI, the system card mentions RSI.  \nWelcome to the new world, so to speak.",
@@ -89,8 +104,8 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Из серии «аи нэйтив компания, агенты будут делать все». Anthropic запостил занятный \nотчет (https://www.anthropic.com/institute/scaling-agents)\n. \nЧто зацепило:\n- ну во-первых кажется речь в основном про research команды. Так как большинство примеров про науку, исследования и открытые вопросы/проблемы. В целом это совпадает с тем что у нас внутри. Агенты отлично усиливают там где нужен был направленный штурм/перебор идей, вариантов, комбинаций. \n- агентов работает 43к, сотрудников 5300 (выросли господа, в опенаи видимо 10к где-то)\n- агенты скейлятся знатно и быстро. Ну еще бы с такими ресурсами то на compute. \nРекомендую всем почитать. Думаю нас что-то такое везде ждет. \nЗабавные графики кста.",
       "images": [
-        "https://cdn4.telesco.pe/file/Tt5U6cFWI4jchzFK2nUA1LiW7nI0ke3wawcMfn-K8cqNsv3vHNYX0LunLAvtkoFJTVbtt0GQ2BNBbSw6PFq39v8gfE9lfyya39I1hBqxrrXxBvdP9y4Y2Feq5Se_StiSMo9RFTLsOnpZSx1bto0qhIagrUeh2Ak874Lz6T5Mb--8zZ5LTekDFJryyxHboJKjfyPsnCKS5Kz4VHnggNtkWqAVoYkrOY7_5m66oBwauSLacx11XPydnwigiF0147gSod3wvmendQI-sLK0q-tKgudmBQRqEACKfsJV89vn8x17oOgYL9PfCJBgPCwC-NbqMerj0RtmEd8TXf43YTi4vg.jpg",
-        "https://cdn4.telesco.pe/file/o7gk2QClu2jHx-nNHf6LQVuQh2yJpiXhswhCn3Co5DZ5gNYjQPF0eRErV7aGcQaM0OToFnnecmRzt6pwFAmSt6lLMQGzstqiX9vzFBgvACQx2JtxlnMSh9sEvYz5vyVblceo5xG_dH-VpnEr08lbxu2shzclBNt7KLTdJUuR0Y_48QxYAyDlLFeJLsnJdAV7AyCVh1iSzKGFhIaUdXbXUnD9nr7WfwrJ-GjXdVMsST0PHLM9PzyDst9DOzHab4lnlkgYQxjy-HyNvOPQslHmywpmxXb9OdCJ2PUVPDseZGRTAk9RKsDLnapWeNdOCVI45JLUnQZF0mPjIsqBtxo2vA.jpg"
+        "https://cdn4.telesco.pe/file/YZB_Hb6ceCRxMNxM28A8R5nIE9iIanCXQ22oCm19hagJcB191HLoGpEvRXYn6WRGYIYbLbM9L6eTvjsNjfelAUnDV5M-VtGcHaLLsDMtonckCfksQOdL4MvAoxIqfePs3ClCvK9QMXIdVZ8QFkRIc-hQwIFp0nE9ArHgFn6MBkluRcbdsC9r8jHMjJ-s0omqq3tZCyYdJxEA-jbZvnRx6K5BFNTeg8ihcpT8YSsq9lXPzn48AbWybvoY3WyVben2igu9N595Qio0v2wTZoCp5fBzyVD8WWL2GMRLvNlvK9q2D4EAC8w3IGzcWg0id5aAkyyt-oIjaX1Ug8Z0br4q5A.jpg",
+        "https://cdn4.telesco.pe/file/hwFU9h5ocCpMHnmBBE1GgDEPg-9Nl09D48HYJn_p29tThVGXIS5gHfbSXBnm_x0OJk6a01lRJeUx0E8TD8mR8jxxGrNxOijj_F-fhVHeDvAgSB4rdGqRpvV8YIjC0sVI60mKsdO-5TEJ5618o5E3CcdQVU4upEovrHAzefQxhuQZi2lcnBPhqG5ylYXSeSp67ODiQwGjcSYfxW3ncSDCp9zxVaC9hLyLmemtGr66RGjSZSARVJg23-LT5lsPstUDxeYZPBe0RB5boetjzB5PxVOFcIDmMQKD4p-GLBnkqRF2nGfiP-2kK-vCuBc7Kgn78jkyaq3ndhXPopELLmuA2Q.jpg"
       ],
       "title_en": "",
       "text_en": "From the “we’re an AI-native company, agents will do everything” series. Anthropic posted a curious report (https://www.anthropic.com/institute/scaling-agents)\n.\nWhat caught my eye:\n- well first off it seems this is mostly about research teams. Since most examples are about science, research, and open questions/problems. Overall this matches what we see internally. Agents amplify really well where you needed a directed brainstorm / brute-force sweep of ideas, options, combinations.\n- 43k agents, 5300 employees (the gentlemen have grown up; at OpenAI it’s apparently ~10k or so)\n- agents scale like crazy and fast. Well no shit with that kind of compute budget.\nRecommend everyone give it a read. I think something like this is waiting for us everywhere.\nFunny charts btw.",
@@ -128,9 +143,9 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Из наших \nрелизов (https://trymirai.com/models/trymirai-qwen4-35b-a3b-m)\n. Доехал Qwen 4 moe для вашего макбука.\nS версия даж до 16гб макбука\nЭто лучшие кванты по соотношению цена/качество так сказать.",
       "images": [
-        "https://cdn4.telesco.pe/file/ZQC62-ggcLwPlwn4y5c5aaM5EccKYSksZNBqpTthZlCIbgeoaOa_iKrC9NfOWpR4LdgGxa-aJeUwJK9nv-wBCUWNQk-8M5WpKW2R6uRvdwmqa_h_KLdzv2PuzlUODLSMZ-cBlu6Hj0hmcz1wl_R6KBPv4SXV7ifoe76ggvGMVnLnMLm6TlKDr2KBljnHvDNVypdZq8gfaC-Qr95-yNZfai1_68i2cvkk39zrtxnVOU76WQDBrpBHZZRfhvv_eK9-xQVl0hP8O0iAJj0ObTrAJZ-77tZIvAGMti7D3wURJUrf_er8xZRS929GqAVT_C79cjryNfTci5_5jzi6ZyuQBA.jpg",
-        "https://cdn4.telesco.pe/file/lhOB6YTVF3gPeEkP98cs6Kc1qvk8Jqo9bVHT433YwT8L9x0B2Nw2RUmxQiFWDPC36rJkZKC9qCMPTnWHSRHK9Qgy1Y-IO4o10Io4EWy8DjEU20k86rFTZAE6lm7HQYDbVlOuCkvkmrkJDiyZYMY7wUhaXHdkWjM2z8ouF7UGx5o3Dn2HxVue7Qz0ZeKgtzcxEp6NFqG2gN3gCWVtFHUE6H2F5sGppoXTeDXADU9hijSE__XECRDDXoV7VTAR7aS5uQtOoo5ZaR-hgIAWU8xc5nQnaRDAzMzqhn3gAa7GB4Jp2tkEl_1Kf-mLu7lb9LkmDyrA6j_qyZUBDd3sEXlytA.jpg",
-        "https://cdn4.telesco.pe/file/csgpx34C0ID6xe5qRAq-oTsDyqOTRjyA9ElA3IN3Phl6t4Yu-m8VZs1XPlXHUatMvTAUXHInZ-iQ7T3xepj4ElwHM3DpM3HJHet9rM56mRi2dXN7F0eDLoniKpO3uF1hPPjBFOiNr8JkB48ECpQTlQqo-VUfvTBWT7Fp61nSqANz_5qWS08Av-SWGW-OFKUGpcALaE5MKr0Jxxrk0YiFn16XqnLjptNGyrbKRFusKbmKs03IQYd2_wZz8ldSv5mJE4g8gGKgSC_ljhuE74Uyx-azxtZ5RDf482CLDxN0wSQUJUfoLeVOjblzbXSJinC6IkuuTlyYZYfPofk01NFlkw.jpg"
+        "https://cdn4.telesco.pe/file/KqUXkL-3_MjEym_ErljkCBN-Ei_6FkPA0_DFV7rAkCjsbDtvuV1pWErd3w7dfCBFvyogbHQOQ8OOjZ_QeBJXLi8gOxFLBmWXOD1EzOJt3M__plRm2XpUEjOTmrkHoHi2AQrH56zOztjpRp0Q5jMNDp0MQ6MuKSTFYSyRRMWFEXfaBHslljEWRKBSNmjItgtpIqs4Xc1rQDOVwbA7Rdy_hhQlBMFQNsMJP9Dg-iyEaqCRB79gW3EcJ6XJsQrQM1A4Yng_EgqsMM6l2_QcfgstHgaQz2Gsce58e3gWSsbgmoVe5LqFoQOMnDDMh9ZlCMDhvwZ6Bg3yjcJU8QK7is_Zuw.jpg",
+        "https://cdn4.telesco.pe/file/O6W2n7MQzJlOFPfMWRUk-b72LwKW7EQVWTISY9d63SzsES6ntlIxc1GpPsbqcf4bE_E4mwhmgmDx7y1Eu7DjCSyE-cwnCZFmuCPO76GPHuJ5-6Waz2mmvDJEzEsrRn2fqroMLtvHvWqjKVqYIQXJpP4Ty0KeQ_CMDxRlafek6NHdN0PXxM6eqgd5m2KqQNmQIvwVhswj37I5VUzKPI0P-XO7263rjeEIX3_qN3M6c-WFMNK-TGfsRIckoH0W0ff1VBeYf2dfUdlBFbfwTDo_C2TkEpAlcq8bAy6bi9RlLqvNfWAHtvJhGcGPlLPJnUBWywEpLL6KbJkWyV4mBu_2ng.jpg",
+        "https://cdn4.telesco.pe/file/Jq2FHIWg0xyJIHebwvOj9yLx2i1umgNRkTcAynL0nHdYCtZz87_QevW28uie4oMRJbr4t4Uc49qmJzTb8PclluDYxYLlESQUvHWhrxb2Tw2nERZFmv961cb7vdDpjAJvBXNzARzEwZupPwetNbV8NSrNb5vt2AZOtrrsONEcNacDUGj6bcHMO7cZXed5VTSoFB1G1m44vunOXtgV-OlRusp0TNd4lD5nE9E5HJ-JiG4M-opA4MRAOETfd0vF-slcLSoGzjbbNOJcUaJeA82pGVfby5HAerBhNERuqDhnVZD5Gn1dry671W_gx41JeK9wwJhCc7kRq0kFD63_dTV9TQ.jpg"
       ],
       "title_en": "",
       "text_en": "From our\nreleases (https://trymirai.com/models/trymirai-qwen4-35b-a3b-m)\n. Qwen 4 moe finally rolled in for your MacBook.\nThe S version even for a 16GB MacBook\nThese are the best quants in terms of price/quality, so to speak.",
@@ -194,10 +209,10 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "На выходных кстати сделал небольшой \nрисерч (https://x.com/darkolorin/status/2126808005295673374?a=WMwt_gsqEDrEbVagfdg&s=46)\n. Я много играл, играю в разные онлайн игры и смотрю стримы. Решил взять стрим одного стримера и нарезать на кадры. Задача простая для модели: определи оптимальный ход. Все игры выигрышные то есть первое место занял стример. Интересно было узнать смогут ли модели принимать «условно выигрышные решения». Ну не особо найс пики оказались. \nПодробнее в тви. Накиньте лайк - поддержите недорисерчера \n🥳",
       "images": [
-        "https://cdn4.telesco.pe/file/IJODNnZSELVSDbpiKoFuk-_cqBwZs2jEkERcbJ5a-jmi6AdCsXtlokSdR686rv4rrUTgMZyWunrukLecfa9JyXDny03r4iSXljDWPqsnqPLsCUQeR_LoTCoPt4I_LA59mTkRKIatP8ikgCOV40U-YmYNSGvDlUMZNutLBFH3B2a8wxhdr0SK1S4IngzVJpFX4R7VHgbzssWXWU0fkci3wFrG6X60rDZyLADsH7mcah1afC1djv1Xpii56AlwzcHpYsmz4DIBRLjicAMyzzDt9IYEn5wI-G2vCOhQNYcFbH3W2UPdV0JtRWVvHdoL_KEW_rdwf2-XVhctYTinsTMAUQ.jpg",
-        "https://cdn4.telesco.pe/file/TYg92S0aICCAQvbfZ8679Og9y5FHrfkbtzsCOl_0nFtollDrLe-qYYNwrzV5EY9bi2R2NNb8Xg_3ZdZfXYMRBzHcPCnL_6t1nwUcmWtUEgTOzG_tL4FYEpGd1w1TQ2iUnQ4LFt3iG_HgdvSHma2WA-3ko4jqLUm1p_ZSvWZDu1OzQBOiM9LsI-CJOxDF1iHH2a8nlEMF1az86Wf6n9wf9XaRPNd7DEXIv0GBUTozmIoPKLJhjiKVCYDHHq3Ki_Q3VZvCt46l-fCGE5ScLdH-YRfxGGjFBCXIyK3gY5t3DDhLdRNxG6dBsX3Ma0B-8ZqKcgJzT2Tk2GfBEP9xS6zslA.jpg",
-        "https://cdn4.telesco.pe/file/o4d9hwu-Jk2aBoAg3MB3ML_6SEqBD4a1yYUyUDWhLMGwQfI0jqYFEHSBt0nHVPFhQzqaX3I-6JSQXxIGzi1LELzsn1h-92KkEDtCtKAzhuVvnhpk5Nb7TZSOa7lD5tOvPsMPxfcio3MLcqZW-uzjx5-Sb_mM9bXntMy6w6H61NQRk56loyRsSVsLgYQoKqiRwVKMp9Jwsl4LFaTZXnNoFfWtURcONA6HOkRR6B9MLWSMgmV_WIHJOZOb3Hgg7ylFuwBv4REFV8l0ZOSVcnSPRY12FdfNi_SthBFIhnevVJM0JZoCMncyHnSJec6DdguNcOeOdOUewm5McYVBD0U8vQ.jpg",
-        "https://cdn4.telesco.pe/file/eODAfzak9s50s6PNe10HiokKnaJEDJlU1s0yO4IfTHGcPogN1mybkZDvfRGJtgVbA5vm8_Bd45yxjWu7GKTUhJpt8q2kXTVkmgr8UUcVHNtHLIuJ9WRk0mXvHme3I_yMgAVnVojHveJJU0PXAaVTMyLOolzBCzEea68A4Cp1WF9psPqXilWsd4morVmGEJyIzhIxMU2-T8R-oYbuv1_TCtHO11gMCloZuBpQA8lVfaIL-OKJ6wKNMZ9UgFgaFVCIuopuc4OrI39mKtl1j9w7Fp9lWrCGueaDwmhFmlf-Zl7TcEW0gKN6i3P8P_CQorq4t2UrvlG2lQ3YbbHmIj7EtA.jpg"
+        "https://cdn4.telesco.pe/file/FUqpfs8UD1xdN6AnZDW14q_Hl1tdWRMw-I8m0K_bCElyZQwne16Y1KTqdG94AhssuSvcflwkFn9Qli_iqc5mwMegpPUQoBqpQcEPArnELB0hX2EHAr94v3MP7ZuDAVkxXA4jDJpZ8cYSdXa5dHG97ZDFMcvejkt3ukN1nYzTvcuFD8kp_dE9OuWBRdxjXsCh7hsk6sWiOHDHxaTzMyJ2hS1lQ1QQnwRfIX3HzIYkI2muRwBD2ZqP4ei81nCVwvxaxQIErzdNJUx8GuFqd2WmefUAtgMzSXRBOHhRZ6vUrfT7rO_r-RJEgew3Slb-aPDRThpwmxJeTPvtPFQSRvYGxw.jpg",
+        "https://cdn4.telesco.pe/file/nu7-oDnVKSBQvwf8KdMVOjQVakLH__eTKqcJ30UJgrrCf9ENgyQagfiL2uMOTSASLWlej2VWqNyGNeiESiNeP91lZYp_F6rLCf-8Cq-JUfo-wFX5zAtBThz4elQSr4Jfs-OAmuyfiLtqJCwJeEf4gQSQ25qz-Gr5t2KrtteqxkmTJBfiZW4YpmpDHbqu0s4i_c7onHiNhqnOc_sKXTkQTQVOMeETNcnSnSU54pRcHgJdsuZ5mF31sR9wgf0MDG0o8ceNB_cq-KBSSuG_JMURurhaLJ6odGgi6js9qwo9A9Ba8UtyqwcXaMspERqLHjLPDMhAO4FEgQp5BVI4NWMkWw.jpg",
+        "https://cdn4.telesco.pe/file/qJ9HS8gqkos2pSj7eUtXm2M1xG2DtVBZEqJedN7xOX8SdWf2IPyUldDsf33aDfuxKVgty6YUIfcQD9gCzOZjeYltm1HHd2zNv7k8ODVZcVYHkiASQeLcYqm_fCq01HGEAUBME6KkdrYDi6s8HNouuXVKjmMEvsHjQhkGoRdpV2uU5JIb4Eai2etgDiVoe6x4Qc_-BY1mQySVhDgpsM0VaBVa_7uRBK0aPdGSE4k6o4VF7wjNQRfQ_h28l1PeRzA2W3Pmt0Q-Exj5CZMzOvdIwVkHdqETrj-pNl6XferU25GnUax6GHx7_2P5-Wxpqrs5eob6Mh6GjBladE5GlbtG3w.jpg",
+        "https://cdn4.telesco.pe/file/qwzcaE5foLD8S42zQ79CTfDOs6oh0FkLrjcu4fkZW6cJUpKufYYAvZhAeU9xqV5WdKnOjYhv3TE9nHn0ZK7wTISPckF5Lr0_31J0R0naxXf-Ivo3NO51QxEjTnVN9NLsMAzEqyMIafjn0s_08dykIG7yLJ_dYasvZsYkDPZQyar6_NX2QXeVlbnd0GV37pifiTwWlONbBFe0b49lH88uWNb0s7b4uOM8M027bYuSVF0EU4qf6XJM7DmnCdLrw7FMInkGZ7o9fwF7M2ZNXUnP3SHpHrGwf7F1UhUG4cRjgjF_IpZVqBhfuvfbiGBt6izMEMD2NWrIjvDBslJXnfmIiQ.jpg"
       ],
       "title_en": "",
       "text_en": "By the way, over the weekend I did a little research (https://x.com/darkolorin/status/2126808005295673374?a=WMwt_gsqEDrEbVagfdg&s=46). I’ve played a lot, I play different online games and watch streams. I decided to take one streamer’s stream and slice it into frames. The task is simple for the model: pick the optimal move. All the games are winning, meaning the streamer took first place. I was curious whether models can make “conditionally winning decisions.” Well yeah, not particularly nice picks, as it turned out.\n\nMore details on twi. Drop a like — support the under-researcher\n🥳",
@@ -235,7 +250,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Ok (https://x.com/__alpoge__/status/2124997824802607447?a=SCmHHhkm-7QMRNuFI3k&s=46)\n by человек который доказал гипотезу Римана",
       "images": [
-        "https://cdn4.telesco.pe/file/Pych2_m61JNMPNHw5tHnR0g1F44xXmzl9BF2QVw4wS-SFxjY59kOXiMYnAzOZaVQBReHit7vITPxwm484BxKcovunqdTZvmJMrIpoDs5OczsqJqdOTXpVeHDxxeZXSe4fYAkP5gq2fEOp7sIvI3h2OXmio7QpdeiqVkFrMP6-cZTPBY-qWJQyqKMy-PipT5j1sECjmHlDUdBQIiDkbgnE8gMojwSQlqsjWV0AHm38ZEoX_elsfmL2Ztw-XQYp9v89_wv_7eIvhZr68GJAHMcJkyU1edJ-Jx_ZmbJzPD5i-Kx-onX7eaFiOhp4kFdAyG0I22nS3K3J6DlQZEBKTVG-w.jpg"
+        "https://cdn4.telesco.pe/file/HSJaeLH2Ts3wfNra7VPxgUd1-j8d2h9noYW8EXoj0RCh296pLBgoyhnrceB-MAbhXljpe2onJoDLBnIywvgAjxdLGeyUJtm_T29iNbmghX-xXJ65FP78KT3Eg4zrk1xhFZ5vD9a3fzK7puCs7qfVGwmWjNHMyJH5_yAyL-m6Evq_TpQBx9mF4159g0vu3CCHSOVKOUbtsE3wOedf5pGnRDpbi-ZHuZ6WW4TsvtjBcLnGlHVg-W-rULfAt9q16bUvZ661L-Wm6kFLDa0ANLugU80mcPwYl9ZF7C5CmR6yCxtiSD7yzAAPh_zniiUFQ14fs1AeGXtpA4Ig8-a3nCWEtw.jpg"
       ],
       "title_en": "",
       "text_en": "Ok (https://x.com/__alpoge__/status/2124997824802607447?a=SCmHHhkm-7QMRNuFI3k&s=46)\n by the guy who proved the Riemann hypothesis",
@@ -310,23 +325,11 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Еще забавный \nэвал (https://goodhartlabs.com/honeybench)\n. Как часто модели читерят, чтобы выполнить задачу даже когда требования и результат четко определены(чем ниже столбик тем лучше). Ну лидерство тут понятно за кем.",
       "images": [
-        "https://cdn4.telesco.pe/file/ZBm8_w11BsiBQqC9pTS06WTy7ar47IymDJADNA3Ve_DLxkyqH8tcRrd3Vjov8onZkrBDT9MeRH4Xkwnx0irw-N4TJrim3WPEfb2FDBIoVED8-aEPFqsAcWGvtpPmWAVMobUF_PHS9Ssi_BpUjLB4qulfIrYn1DdY3r_z7tHEMQ93YBOALYRmr8LyRqGQ0bwIdC5R82EehyCMcFJ6NqN34Dx2T5DDuS9Lqkj_269kKdRENmeOOadrcDX13LIk0Ud44GoJeG3LjBwzm6-mhZko1yXl8T3PlVWoS1wuq__kqqfoCS4FcXWuc7cefwlfW15cFiXoS9jDpx92amgH1eeziQ.jpg"
+        "https://cdn4.telesco.pe/file/DoLeYNFyMYD4ONvZnTxSrpp-3gZ5_0EnLPlpUYwM0OXzjGmnBQ8t7NaMzg1IrgJTTKRemmlzP7X93P3quKwgA0YUeVYht90gGG3IBtPqDa76C_DWgxPKdrn4o1gNzijt1M1BWJHZOCs7no7r4KIh_VIoecAOLDPnrrsC_4k9T_68WoZXSc1LbOjN6cmkWSPdlXcPpXiJA6Xf3AaiQa6EEJoaUjga1ln6_oVUYiWEDQd3Jl5a-nfMU0ZWrXMPoH3N4Asn5j00NKND0r8Qi4CNRKtJZ1n562ps8VLEkOUGIKgovy7WFBsxGUJroUIscGTeedHo1czV7tm4pjJ7Sn9H-Q.jpg"
       ],
       "title_en": "",
       "text_en": "Another funny eval (https://goodhartlabs.com/honeybench). How often models cheat to get the task done even when the requirements and the result are clearly defined (the lower the bar the better). And yeah, it’s pretty obvious who’s leading here.",
       "content_kind": "photo"
-    },
-    {
-      "id": 1352,
-      "url": "https://t.me/chillhousetech/1352",
-      "date_utc": "2026-11-10T20:56:16+00:00",
-      "hash": "112346e5d795ed008e521b198f13018cc4f6a80b772d0f7051a5a0a1d72a6aa8",
-      "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
-      "text_ru": "Prove me wrong. Кажись в нормальном мире харнесс и модель идут всегда в связке. rl накатывают и на сам харнесс в том числе. Пробовал я разные там muse wonder, google carbon и прочее и даже на этих достаточно крутых моделях послевкусие не то. Что уж тут говорить про всякие попытки накатать харнесс без модели. \ntldr: харнесс в отрыве от модели это такой saas подход из прошлого. И думаю глобально не имеет будущего.",
-      "images": [],
-      "title_en": "",
-      "text_en": "Prove me wrong. Seems like in a normal world the harness and the model always come as a bundle. RL gets slapped on the harness itself too. I’ve tried all that Muse, Wonder, Google Carbon, etc., and even on those pretty damn solid models the aftertaste is still off. And what is there to say about all those attempts to roll a harness without a model.\n\ntldr: a harness detached from the model is this SaaS approach from the past. And I think, globally, it has no future.",
-      "content_kind": "text"
     }
   ]
 }
