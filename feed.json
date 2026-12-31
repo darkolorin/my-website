@@ -1,8 +1,20 @@
 {
-  "generated_at_utc": "2026-12-30T19:32:20Z",
+  "generated_at_utc": "2026-12-31T06:22:02Z",
   "source": "https://t.me/chillhousetech",
   "channel": "chillhousetech",
   "posts": [
+    {
+      "id": 1389,
+      "url": "https://t.me/chillhousetech/1389",
+      "date_utc": "2026-12-30T23:42:12+00:00",
+      "hash": "82b7a802b975d602807a4888a9b078d08e47c4f0c286040fb90b304cbb2cb3a6",
+      "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
+      "text_ru": "На lesswrong появился очень важный коммент про то как устроен alignment у Anthropic.  Это наверное супер важный кусок информации. Разобрано как подходили к процессу и что делали. Крайне рекомендую прочесть. \nПеревод дословный (https://telegra.ph/anthropic--alignment-12-30)\n.",
+      "images": [],
+      "title_en": "",
+      "text_en": "A very important comment popped up on LessWrong about how alignment at Anthropic is set up. This is probably a super important piece of information. It breaks down how they approached the process and what they did. I highly recommend reading it.  \nThe translation is literal (https://telegra.ph/anthropic--alignment-12-30)  \n.",
+      "content_kind": "text"
+    },
     {
       "id": 1384,
       "url": "https://t.me/chillhousetech/1384",
@@ -209,10 +221,10 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "На выходных кстати сделал небольшой \nрисерч (https://x.com/darkolorin/status/2126808005295673374?a=WMwt_gsqEDrEbVagfdg&s=46)\n. Я много играл, играю в разные онлайн игры и смотрю стримы. Решил взять стрим одного стримера и нарезать на кадры. Задача простая для модели: определи оптимальный ход. Все игры выигрышные то есть первое место занял стример. Интересно было узнать смогут ли модели принимать «условно выигрышные решения». Ну не особо найс пики оказались. \nПодробнее в тви. Накиньте лайк - поддержите недорисерчера \n🥳",
       "images": [
-        "https://cdn4.telesco.pe/file/YSgVdjmvJpp6uWDG_hUjknYJKsQyImk8vCvBzUksXisSeKQ-wa70uIoLraNtpAqD5NLuQPGfOWOVocQwHyPuGxw4X3gJNGZFnifKFM1sdnAWsxZ3tGNj0rmBvR0gIjhgJhh_Bvd1z6uOo99DnSr3bR1wAXArP9rA_LrbXp6FBrE6M_eB5md6CyoqUIBng6ww9dbY1JOBPrDx4tbn0-_FiXs4q9wZyMiX3ZLQqklVDBOxJJ0pD3nzEh1L_3ORIiiAmXkKIwyqgZ9AHmkKKLzwG4snneKojhJ2t-Rp-uj8mdrc0BHgzYpl8YbCMf3LHntKqByuERtOAd6Sqw92UpcCog.jpg",
-        "https://cdn4.telesco.pe/file/vo2R_DX1ty1Fdg8rifbJykKan7YDmAsIWpyu5kh-r7rzKWnZ84N0NItcgQ-e6TEhORjdm4ylg1W9JFlFSHo0WuKLk4g0s8S-nRjuQXgKbdE_eNCvVUHLH89l7KjzSwav5WnXOts998M6wWwwI0R3wFTSCoD92yY3AXAZM3t-RQBu2-ede0EeW5CxzmRECYf5_D0FqEwLGKEN5l2pbDmfJk6z1Ff5RaFPs5IW4BU_Y9WzV4vxaPcok0RvY5anXlInSv5h7lsBdZ41saqyyRp-KCtDthPmdQaoViDZHPiD1I00L2-2Rk2_TeBkhCiq8KJMnRZNYxZP8eTMHg1A50DQuw.jpg",
-        "https://cdn4.telesco.pe/file/GE72vrpe-0lLi-abChw7C8cViDQb5Qpviome72--M8S9VhagN_JMpP_6xWGXaYLxZsbkWKZ22-aci_i7lDGlrErtE-O0a8ZB1gYlIFbKJ7clXukfrEV2PkJxZNMR_G_MF52QXownXOOYM8eQI5WqCsjhmCT_aU1RYYTrhl4LfMTb-u6M5KRVA9ADwyPArE3kIKHcwsQB6selZp06JTYf9oAvx0fVRuAiamDPkb_wqyNB5uT7CrFHp82YzsuO3KJYBKrhuQvxE7_d4dfv7ewAzuSbD9zqcqfh1XEe21EbBFLKlOR33fm_1MmZTcv00Eok4CxHLQ9XVKMeKRt_zv2wVw.jpg",
-        "https://cdn4.telesco.pe/file/TWGEhojpOfZQDZQSZAFCCRxw8FWCaEP32-76Pk0FtbE5_9yGYMHMVjVy4GoJTxEzL2EINYf1qQpUMLHkkO2O8Tb4BbZ0FSXUsjdAnQcNQ1Wk8fKfyEofpZ1ep5iVKKBQgcWOeRxnyKjGCKoEC076J9dU_iu5Zkse5Nr3Ado7qQuNcoC9ldha3e1OG0e_oetqEi_Z97Iln53nTB9aXleHzaEblxFYYYtFhMX6gE9k1-zfuxgfM0IHOEMlfHzbJ92amIDeW5lMEPJV_S8guPP1F69o0tOsXVMGj0mzAsKXTtUWp9RkUOB20rZmhyZpkVakknNPFlcHbedr82eBLlGeww.jpg"
+        "https://cdn4.telesco.pe/file/RHHMxP3fUCxwfd2h7oFaubC_cEPq6OzwUKV49ac5UIUErVn9HKjLs47pDoHy9iLOTDbdDE--D9QjxfOBVEjAeX1SU1npR4lVpe4S4FBuH-CEEhWw1zxeh6iXOaDqkCydufM7-XaodWc8Cu0yr2xMgsn1M25e8_JSQZUBxCJdcaeMGFzaNUI8Cf_-XeQLWPN9WBr93mMLIr32hra5FV-KTihFuOdxSkTWsklvTHqmkefOcLfgC7hPFgDD6f5i44nMpzOdwiiP3gj66YrMsHVeJxUbtBy3u1u-EFhHmtbQI0sReO4w9KOVFSvQFcX_yFupvS52KM-vENyq2nuo8QM7eg.jpg",
+        "https://cdn4.telesco.pe/file/BOGicQyko3luHhPFM-l6iPiIBuSi8wtjtXPNLiS10aHAcVb7BYuVs8dB6eV3qmxuEfCFVKHAG1-bAxaDxLzg7FDZiLWhgTJqXWJ4I-iKE97-XDivObLV-bHUDA-WWIFvjCMMrqEQjqoV7YpyxSxg1fRvDdQOUkGwAf-hFjWTpp1eVOR3L5hzU_umPxcvIqX6Cj-j2mGdw20sxsoc1RwETvgLqZKBcCaCDdbT26vhntNZ4LKByaCG7RhqC2LkAnQGaxYbIhc-3lUZVlmXOGW-kLgfN_7AeIDZpDWKYXwLUfsc1kLQZkGVgNsKkW6b1OF6Ni8EE6B8048lXMjtEHWZGA.jpg",
+        "https://cdn4.telesco.pe/file/PJFPgMBO25ZfmFXBmOyMnpagvEZs9zTbGMcsW0UXrBsTDQJrCX83OmUasYZ34pnBLfwof5lWmqDYiSTc8wB00OgqxdySKn-0PAUdcfMnpf8x1H-5P8SdJUqlUYpsRh6ss2W3w73r4F1PMiA4ZwXDufZrddbuBsXW-OQShOuEZozYXKKSpTa5mtZR9GzRlXHE6wh81kIj_ewA3DAuDZxB6ogfFHE_rjJ_SBX9NjehgwjrpLM9fc8zEnSGFLUDDfDMa94V89yNgzFhngb_rpYzKARLs9BpTNNmdpORYYdlzY3Vr5z_rHjfRRPw1iJQyOy3XEhrxBOvAvedYAT7EwTJCA.jpg",
+        "https://cdn4.telesco.pe/file/uCuLtViiGxkik0raFtYCGCD68WIl3e07GERZ6qkjqylneFjCxq4brU1tWFItrs01Dyo9MUp0es--Fsf8CNkKJGNKgne1iHD2r-MR4GuDSR1Vb9BPbVuza_vQHW2p0N9tRpZh2lVDobgp0MzpX9xgjjhmmMOqHJGQQ0c0Xnk5BAIU5wjoSTmnlm6SJxLUvhqSSIAzwDcT55ZgtvUfS0g6UVtwoQ8BF8xeY2HTvFj5pDJLTSQymQikhmOCsogoeGjZLSaIdGt5bgPW-qNJ243f59F5YR0ad7CR9cCAwILm-Wd3j5w52Ai8ipgk0PplfWGU9SObmnYFyIvrHsOuX7oEiQ.jpg"
       ],
       "title_en": "",
       "text_en": "By the way, over the weekend I did a little research (https://x.com/darkolorin/status/2126808005295673374?a=WMwt_gsqEDrEbVagfdg&s=46). I’ve played a lot, I play different online games and watch streams. I decided to take one streamer’s stream and slice it into frames. The task is simple for the model: pick the optimal move. All the games are winning, meaning the streamer took first place. I was curious whether models can make “conditionally winning decisions.” Well yeah, not particularly nice picks, as it turned out.\n\nMore details on twi. Drop a like — support the under-researcher\n🥳",
@@ -250,7 +262,7 @@
       "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
       "text_ru": "Ok (https://x.com/__alpoge__/status/2124997824802607447?a=SCmHHhkm-7QMRNuFI3k&s=46)\n by человек который доказал гипотезу Римана",
       "images": [
-        "https://cdn4.telesco.pe/file/SjjCzOgS3NTy8azC0vbnejPiGGc-XGwThgmAnA6x08gZ773hqfI4Fn8g3If3I0FVzof8x75O-BD6IgxAgrDBeDXJQn4qgoMWdCrBuUiFJ5H17Wz2oWefMnHcdVnLa-I_m6gATStI_6heqJhh2L-RVztqQl5k_EQaQX0OdjUBsVjz8GC0XHGQ7prQDZKz_w4x-xJP0zkD34z6l3igGsE_Y2jYooDpPbDqjy1-9ETiSy-El5K_mYq3flcl7ixe9k2cp78m7Uh9uOLxqrGnwYdqKsDhEdQjbWl28kMA5QXbo2cUglBmqInB35LYQnYQ_tHCLWJt4fqhbtKELwJWP8L5dg.jpg"
+        "https://cdn4.telesco.pe/file/i5c5M9FX3HPHP-E_GoBSPWKBPhKBAkSC74VBZeu69gxFSRxVKBz0HWySBed9KG0YH7xjOxC8ihRSxfxnlEBfF-BqVFD4cRagQdyDS_O5ebDt_CH-iPY24XfGA9vq4orLIccyqYGVksI37AV_XDFQsk-BF51ofiTx7fiVeN2EtmyUavib22XhH0CWiJPC-Cv2F4YsWZkyYSSAA7LCgGUlrDB2TT8nwUpAE1s3ROc_vdavivEP8dp7Jq7rDlrnV7gIRBiA6KBEcqlox-riPNBJCXevAaK9DfgN96n2nOzrbDBXul13dU3J_s46sIlBeBFfiBlwi4vh4hrlO0meRv4x2g.jpg"
       ],
       "title_en": "",
       "text_en": "Ok (https://x.com/__alpoge__/status/2124997824802607447?a=SCmHHhkm-7QMRNuFI3k&s=46)\n by the guy who proved the Riemann hypothesis",
@@ -316,20 +328,6 @@
       "title_en": "",
       "text_en": "What amazes me most year after year is basically this. A founder comes to me and says: like, look, in YC they gave $5m to guys just like us, so how come? We’re doing the same thing, only better. Look, we’ve got customers, even more revenue, and nobody’s giving us money.\n\nWhat a wonderful world, of course. Wonderful.",
       "content_kind": "text"
-    },
-    {
-      "id": 1353,
-      "url": "https://t.me/chillhousetech/1353",
-      "date_utc": "2026-11-11T18:33:33+00:00",
-      "hash": "9c72c1b78bf8e0399b166734b5b257d6e3a5006ee90d609b8161bcc04635077d",
-      "translation_key": "openai:gpt-5.2:pro_editorial_translator_v1",
-      "text_ru": "Еще забавный \nэвал (https://goodhartlabs.com/honeybench)\n. Как часто модели читерят, чтобы выполнить задачу даже когда требования и результат четко определены(чем ниже столбик тем лучше). Ну лидерство тут понятно за кем.",
-      "images": [
-        "https://cdn4.telesco.pe/file/j7heEeMyJI2Iboi1NAZNdB_ayHgxDk65rfRIU8QiND-SYi5YEuj4lq1KyYZiR7LKysF4i0uP6FFO7u9BPDtPJx6eVKGghjz12cg_MJnpGs7Tp1_f2gs9z-zT2ra1V0ooaq6J9CWrQvbBbEYfCiIWnhzrUzNDD2Y16MPNbML9PXp9Iy4KW1m872g-J2r2ZfIL8fntr-S4x7BDrol2xGpQdDvZkEjpXRqu8RwWhziBbRAuw6UdXgU3p58CPdlnVz6NPBgvbwMhSJQzX_Z-CG2xOkPK4Erp1l1QwPw0AUa18_z3t64Wz7yDbgSvCyHOKZT-dS3gPiMfDQ6PTc5hsCimmg.jpg"
-      ],
-      "title_en": "",
-      "text_en": "Another funny eval (https://goodhartlabs.com/honeybench). How often models cheat to get the task done even when the requirements and the result are clearly defined (the lower the bar the better). And yeah, it’s pretty obvious who’s leading here.",
-      "content_kind": "photo"
     }
   ]
 }
